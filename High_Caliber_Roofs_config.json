@@ -1,0 +1,179 @@
+{
+  "version": "1.0",
+  "generatedAt": "2026-03-13T00:00:00.000Z",
+  "company": {
+    "name": "High Caliber Roofs",
+    "legalName": "High Caliber Roofs",
+    "businessType": "Commercial Roofing Contractor",
+    "slogan": "High Caliber Means High Quality Commercial Roofing. Trusted, local commercial roofing specialists serving the Southeast.",
+    "description": "Since its founding, High Caliber Roofs has helped property owners in the South-Eastern area, including South Carolina, North Carolina, Georgia and Tennessee to achieve their goals with the best commercial roofing repair, maintenance, and restoration services in the area.",
+    "yearEstablished": "20+ Years Experience",
+    "openingHours": "7 Days a Week",
+    "paymentMethods": [
+      "Cash",
+      "Check",
+      "Credit Card"
+    ]
+  },
+  "contact": {
+    "phone": {
+      "display": "(864) 256-1227",
+      "link": "(864) 256-1227"
+    },
+    "email": "info@highcaliberroofs.com",
+    "address": {
+      "streetAddress": "",
+      "addressLocality": "Spartanburg",
+      "addressRegion": "SC",
+      "postalCode": "29301",
+      "addressCountry": "US"
+    },
+    "geoCoordinates": {
+      "latitude": "34.9496",
+      "longitude": "-81.9321"
+    },
+    "googleMapsLink": "https://maps.app.goo.gl/DfSU8rLxizx4h4XC6",
+    "googleMapsEmbedUrl": "<iframe src=\"https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d104588.40062498988!2d-82.03670565!3d34.94960025!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x885787739114a7a7%3A0x5efab826710239d1!2sHigh%20Caliber%20Roofs!5e0!3m2!1sen!2sus!4v1710000000000!5m2!1sen!2sus\" width=\"600\" height=\"450\" style=\"border:0;\" allowfullscreen=\"\" loading=\"lazy\" referrerpolicy=\"no-referrer-when-downgrade\"></iframe>"
+  },
+  "branding": {
+    "logo": {
+      "header": {
+        "path": "/images/high-caliber/high-caliber-logo.webp",
+        "width": 300,
+        "height": 146,
+        "alt": "High Caliber Roofs Logo"
+      },
+      "footer": {
+        "path": "/images/high-caliber-logo-white.webp",
+        "width": 300,
+        "height": 146,
+        "alt": "High Caliber Roofs Logo"
+      }
+    },
+    "favicon": {
+      "main": "",
+      "sizes": {
+        "16x16": "",
+        "32x32": "",
+        "192x192": "",
+        "appleTouchIcon": ""
+      }
+    },
+    "footerBackground": "/images/sections/footer-background-01-noise.webp",
+    "colors": {
+      "primary": "#2A2A2A",
+      "accent": "#46EA00",
+      "button": "#46EA00",
+      "background": {
+        "light": "#F4F4F4",
+        "white": "#FFFFFF",
+        "lightGray": "#F8F9FA"
+      },
+      "text": {
+        "primary": "#212121",
+        "gray": "#828282",
+        "charcoal": "#2A2A2A"
+      },
+      "theme": {
+        "light": "#ffffff",
+        "dark": "#282828"
+      }
+    }
+  },
+  "services": [],
+  "seo": {
+    "siteUrl": "https://highcaliberroofs.com",
+    "siteTitle": "Commercial Roofing SC, NC, GA & TN | High Caliber Roofs | Free Estimates",
+    "metaDescription": "Expert commercial roof restoration, repair, and coating services throughout South Carolina, North Carolina, Georgia & Tennessee. Metal roof restoration, spray foam roofing, membrane recovery systems. Free estimates available.",
+    "keywords": "commercial roofing, commercial roof repair, commercial roof restoration, metal roof restoration, spray foam roofing, membrane recovery system, commercial TPO roofing, commercial roofing contractor, Spartanburg SC, Greenville SC, commercial roofing South Carolina",
+    "ogImage": {
+      "url": "/images/heroes/hero-bg.webp",
+      "width": 1200,
+      "height": 630,
+      "alt": "High Caliber Roofs - Commercial Roofing Specialists",
+      "fileName": ""
+    }
+  },
+  "geography": {
+    "serviceArea": {
+      "primary": "South Carolina, North Carolina, Georgia & Tennessee",
+      "state": "SC",
+      "displayText": "SC, NC, GA & TN"
+    },
+    "serviceCounties": [],
+    "geoMeta": {
+      "region": "US-SC",
+      "placename": "Spartanburg",
+      "position": "34.9496;-81.9321",
+      "ICBM": "34.9496, -81.9321"
+    }
+  },
+  "social": {
+    "rating": {
+      "ratingValue": "5.0",
+      "ratingCount": "50",
+      "bestRating": "5",
+      "worstRating": "1"
+    },
+    "showcaseVideo": {
+      "url": "",
+      "title": ""
+    },
+    "googleReviewBadge": {
+      "path": "/images/high-caliber/high-caliber-logo.webp",
+      "rating": "5/5",
+      "text": "5/5 Rated By Our Trusted Customers"
+    },
+    "googleReviewLink": "https://search.google.com/local/writereview?placeid=ChIJpxSRFJtzV4gR0ZcjEGeC-l4",
+    "socialMedia": {
+      "facebook": "",
+      "instagram": "https://www.instagram.com/high_caliber_roofs/",
+      "twitter": "",
+      "linkedin": ""
+    }
+  },
+  "content": {
+    "homeHero": {
+      "backgroundImage": "/images/heroes/founders-roofing-construction-hero-homepage.webp",
+      "title": "High Caliber Means\nHigh Quality Commercial Roofing",
+      "subtitle": "Trusted, Local Commercial Roofing Specialists",
+      "features": [],
+      "ctaText": "GET A FREE ESTIMATE"
+    },
+    "videoShowcase": {
+      "title": "",
+      "description": "",
+      "videoUrl": ""
+    },
+    "contactCTA": {
+      "title": "",
+      "description": "",
+      "backgroundImage": ""
+    }
+  },
+  "typography": {
+    "fonts": {
+      "primary": "Poppins",
+      "secondary": "Poppins",
+      "accent": "Poppins"
+    }
+  },
+  "trustindex": {
+    "script": ""
+  },
+  "updateInstructions": {
+    "criticalFiles": [
+      "app/layout.tsx - Update site metadata, fonts, theme colors, favicon links, and all metadata tags",
+      "app/about/layout.tsx - Update schema.org LocalBusiness data",
+      "next.config.ts - Verify configuration matches new domain"
+    ],
+    "configFiles": [
+      "next.config.ts - Update domain, image domains",
+      "package.json - Update project name and description",
+      "public/manifest.json - Update app name and theme color"
+    ],
+    "componentFiles": [],
+    "styleFiles": [],
+    "notes": []
+  }
+}
