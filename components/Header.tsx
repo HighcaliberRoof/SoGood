@@ -5,7 +5,7 @@ import QuoteButton from './QuoteButton';
 import Image from 'next/image';
 import { useState } from 'react';
 import { usePathname } from 'next/navigation';
-import { MenuItem } from '@/types/site-data';
+import { MenuItem, SocialMedia } from '@/types/site-data';
 
 interface HeaderProps {
   companyName: string;
@@ -17,12 +17,7 @@ interface HeaderProps {
   navigation: MenuItem[];
   ctaText: string;
   ctaLink: string;
-  socialMedia: {
-    facebook?: string;
-    instagram?: string;
-    twitter?: string;
-    linkedin?: string;
-  };
+  socialMedia: SocialMedia;
 }
 
 export default function Header({
