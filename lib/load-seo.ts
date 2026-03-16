@@ -38,7 +38,7 @@ export function loadSEO(pagePath: string): SEOData {
       keywords: 'commercial roofing, roof restoration, roof repair, South Carolina, commercial roofing contractor',
       ogTitle: 'High Caliber Roofs',
       ogDescription: 'Professional commercial roofing services in SC, NC, GA & TN.',
-      ogImage: '/images/heroes/hero-background.webp',
+      ogImage: '/images/commercial-roofing-property.webp',
     };
   }
 }

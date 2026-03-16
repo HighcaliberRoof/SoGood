@@ -97,7 +97,7 @@ export default function MetalRoofRestorationPage() {
           { icon: 'award', text: '20+ Years Experience' },
           { icon: 'star', text: '5/5 Rated' },
         ]}
-        backgroundImage="/images/high-caliber/metal-roof-restoration-7.webp"
+        backgroundImage="/images/metal-roof-restoration-7.webp"
         backgroundPosition="center bottom"
         phone={data.companyInfo.companyPhone}
       />
@@ -115,12 +115,12 @@ export default function MetalRoofRestorationPage() {
         title="Signs of Metal Roof Damage"
         paragraphs={aboutParagraphs}
         features={aboutFeatures}
-        image="/images/high-caliber/roof-restoration-8619.webp"
+        image="/images/roof-restoration-8619.webp"
         phone={data.companyInfo.companyPhone}
       />
 
       <ServiceProcess
-        title='The High Caliber Metal Roof "Process"'
+        title="Our Metal Roof Restoration Process"
         description="Our proven 3-step metal roof restoration process ensures comprehensive protection and lasting results."
         steps={processSteps}
         phone={data.companyInfo.companyPhone}
@@ -130,7 +130,7 @@ export default function MetalRoofRestorationPage() {
         title="What Our Customers Say"
         subtitle="See why property owners trust us for metal roof restoration."
         testimonial={testimonial}
-        backgroundImage="/images/high-caliber/commercial-roof-project-10.webp"
+        backgroundImage="/images/commercial-roof-project-10.webp"
         phone={data.companyInfo.companyPhone}
       />
 
@@ -162,7 +162,7 @@ export default function MetalRoofRestorationPage() {
       <FinalCTA
         title="Get a Free Metal Roof Inspection Today"
         description="When it comes to metal roof restoration, High Caliber Roofs has the expertise and experience to deliver outstanding results. Contact us for a free consultation and estimate."
-        backgroundImage="/images/sections/final-cta-bg.webp"
+        backgroundImage="/images/final-cta-bg.webp"
         phone={data.companyInfo.companyPhone}
       />
     </main>

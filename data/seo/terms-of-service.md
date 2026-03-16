@@ -3,4 +3,4 @@
 **keywords**: terms of service, High Caliber Roofs terms, terms and conditions, service agreement
 **ogTitle**: Terms of Service | High Caliber Roofs
 **ogDescription**: Terms of service for High Caliber Roofs. Read our terms and conditions.
-**ogImage**: /images/heroes/hero-bg.webp
+**ogImage**: /images/commercial-roof-project-10.webp

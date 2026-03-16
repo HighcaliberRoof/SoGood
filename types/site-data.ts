@@ -66,7 +66,7 @@ export interface CTAButton {
 export interface HeroSection {
   heroTitle: string;
   heroSubtitle: string;
-  heroBackgroundImage: string;
+  heroBackgroundImage?: string;
   heroPrimaryButton: string;
   heroPrimaryButtonLink: string;
   heroSecondaryButton: string;

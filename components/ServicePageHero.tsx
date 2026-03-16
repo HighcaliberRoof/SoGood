@@ -6,7 +6,7 @@ import { useRef, useState, FormEvent } from 'react';
 import Image from 'next/image';
 import Link from 'next/link';
 import { FontAwesomeIcon } from '@fortawesome/react-fontawesome';
-import { faClockRotateLeft, faAward, faClipboardCheck } from '@fortawesome/free-solid-svg-icons';
+import { faClockRotateLeft, faAward, faClipboardCheck, faShieldHalved } from '@fortawesome/free-solid-svg-icons';
 import { useRecaptcha } from '@/components/RecaptchaProvider';
 import { getStoredParams } from '@/lib/google-ads-tracking';
 
@@ -215,8 +215,8 @@ export default function ServicePageHero({
                   <span className="text-base sm:text-lg font-medium whitespace-nowrap">Exceptional Quality</span>
                 </div>
                 <div className="flex items-center gap-2 sm:gap-3 text-white flex-shrink-0">
-                  <FontAwesomeIcon icon={faClipboardCheck} className="w-7 h-7 sm:w-8 sm:h-8 flex-shrink-0" />
-                  <span className="text-base sm:text-lg font-medium whitespace-nowrap">Free Roof Consultations</span>
+                  <FontAwesomeIcon icon={faShieldHalved} className="w-7 h-7 sm:w-8 sm:h-8 flex-shrink-0" />
+                  <span className="text-base sm:text-lg font-medium whitespace-nowrap">Licensed & Insured</span>
                 </div>
                 {showFreeInspection && (
                   <div className="flex items-center gap-2 sm:gap-3 text-white flex-shrink-0">
@@ -277,8 +277,8 @@ export default function ServicePageHero({
                   <span className="text-sm sm:text-base font-medium whitespace-nowrap">Exceptional Quality</span>
                 </div>
                 <div className="flex items-center gap-2 sm:gap-3 lg:gap-4 text-white flex-shrink-0">
-                  <FontAwesomeIcon icon={faClipboardCheck} className="w-7 h-7 sm:w-8 sm:h-8 flex-shrink-0" />
-                  <span className="text-sm sm:text-base font-medium whitespace-nowrap">Free Roof Consultations</span>
+                  <FontAwesomeIcon icon={faShieldHalved} className="w-7 h-7 sm:w-8 sm:h-8 flex-shrink-0" />
+                  <span className="text-sm sm:text-base font-medium whitespace-nowrap">Licensed & Insured</span>
                 </div>
                 {showFreeInspection && (
                   <div className="flex items-center gap-2 sm:gap-3 lg:gap-4 text-white flex-shrink-0">
@@ -357,7 +357,7 @@ export default function ServicePageHero({
                     <div className="flex items-center gap-2 lg:gap-1.5 px-2 sm:px-4 lg:px-4">
                       <div className="w-10 h-10 sm:w-14 sm:h-14 md:w-16 md:h-16 lg:w-12 lg:h-12 bg-white rounded-full flex items-center justify-center flex-shrink-0">
                         <Image
-                          src="/bbb_a_rating-removebg-preview-e1758780005476.png"
+                          src="/images/bbb-a-rating.png"
                           alt="BBB Accredited"
                           width={40}
                           height={40}

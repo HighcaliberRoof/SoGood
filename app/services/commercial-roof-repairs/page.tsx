@@ -100,7 +100,7 @@ export default function CommercialRoofRepairsPage() {
           { icon: 'award', text: '20+ Years Experience' },
           { icon: 'star', text: '5/5 Rated' },
         ]}
-        backgroundImage="/images/services/commercial-roof-repairs-hero.webp"
+        backgroundImage="/images/commercial-roof-repairs-hero.webp"
         backgroundPosition="center 40%"
         phone={data.companyInfo.companyPhone}
       />
@@ -118,7 +118,7 @@ export default function CommercialRoofRepairsPage() {
         title="Commercial Roof Repair. High Caliber Does it Best."
         paragraphs={aboutParagraphs}
         features={aboutFeatures}
-        image="/images/high-caliber/roof-repair-after.webp"
+        image="/images/roof-repair-after.webp"
         phone={data.companyInfo.companyPhone}
       />
 
@@ -133,7 +133,7 @@ export default function CommercialRoofRepairsPage() {
         title="What Our Customers Say"
         subtitle="See why property owners trust us for their commercial roofing needs."
         testimonial={testimonial}
-        backgroundImage="/images/high-caliber/commercial-roof-project-10.webp"
+        backgroundImage="/images/commercial-roof-project-10.webp"
         phone={data.companyInfo.companyPhone}
       />
 
@@ -144,7 +144,7 @@ export default function CommercialRoofRepairsPage() {
         features={data.whyChoose.features}
         trustBadge={data.whyChoose.trustBadge}
         reviewCount={data.whyChoose.reviewCount}
-        image="/images/high-caliber/commercial-roof-repairs-why-choose-us-rotated.webp"
+        image="/images/commercial-roof-repairs-why-choose-us-rotated.webp"
         phone={data.companyInfo.companyPhone}
         hideReviewOverlay
         imagePosition="31% 50%"
@@ -165,7 +165,7 @@ export default function CommercialRoofRepairsPage() {
       <FinalCTA
         title="Get a Free Commercial Roof Inspection Today"
         description="Worried about suspected commercial roof damage? Rest easy. Contact High Caliber Roofs for a free consultation and estimate. We're here for you 7 days a week."
-        backgroundImage="/images/sections/final-cta-bg.webp"
+        backgroundImage="/images/final-cta-bg.webp"
         phone={data.companyInfo.companyPhone}
       />
     </main>

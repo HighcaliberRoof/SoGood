@@ -73,6 +73,85 @@ export const metadata: Metadata = {
   },
 };
 
+const siteUrl = config.seo?.siteUrl || 'https://highcaliberroofs.com';
+
+const organizationSchema = {
+  '@context': 'https://schema.org',
+  '@type': ['LocalBusiness', 'RoofingContractor'],
+  '@id': `${siteUrl}/#organization`,
+  name: config.company.name,
+  legalName: config.company.legalName,
+  url: siteUrl,
+  logo: {
+    '@type': 'ImageObject',
+    url: `${siteUrl}${config.branding.logo.header?.path || config.branding.logo.path}`,
+    width: 300,
+    height: 146,
+  },
+  image: `${siteUrl}${config.branding.logo.header?.path || config.branding.logo.path}`,
+  description: `Commercial roofing contractor serving ${config.geography.serviceArea.primary}. Expert commercial roof restoration, repair, metal roof restoration, spray foam roofing, and membrane recovery systems. Licensed, insured, 5-star rated.`,
+  telephone: config.contact.phone.display,
+  email: config.contact.email,
+  address: {
+    '@type': 'PostalAddress',
+    addressLocality: config.contact.address.addressLocality,
+    addressRegion: config.contact.address.addressRegion,
+    postalCode: config.contact.address.postalCode,
+    addressCountry: config.contact.address.addressCountry,
+  },
+  geo: {
+    '@type': 'GeoCoordinates',
+    latitude: config.contact.geoCoordinates.latitude,
+    longitude: config.contact.geoCoordinates.longitude,
+  },
+  areaServed: [
+    { '@type': 'State', name: 'South Carolina' },
+    { '@type': 'State', name: 'North Carolina' },
+    { '@type': 'State', name: 'Georgia' },
+    { '@type': 'State', name: 'Tennessee' },
+  ],
+  openingHours: 'Mo-Su 00:00-23:59',
+  priceRange: '$$',
+  aggregateRating: {
+    '@type': 'AggregateRating',
+    ratingValue: config.social.rating.ratingValue,
+    reviewCount: config.social.rating.ratingCount,
+    bestRating: config.social.rating.bestRating,
+    worstRating: config.social.rating.worstRating,
+  },
+  sameAs: [
+    config.social?.socialMedia?.instagram,
+    config.social?.socialMedia?.facebook,
+    config.social?.socialMedia?.linkedin,
+  ].filter(Boolean),
+  hasOfferCatalog: {
+    '@type': 'OfferCatalog',
+    name: 'Commercial Roofing Services',
+    itemListElement: [
+      { '@type': 'Offer', itemOffered: { '@type': 'Service', name: 'Commercial Roof Repairs', url: `${siteUrl}/services/commercial-roof-repairs` } },
+      { '@type': 'Offer', itemOffered: { '@type': 'Service', name: 'Metal Roof Restoration', url: `${siteUrl}/services/metal-roof-restoration` } },
+      { '@type': 'Offer', itemOffered: { '@type': 'Service', name: 'Spray Foam Roofing System', url: `${siteUrl}/services/spray-foam-roofing` } },
+      { '@type': 'Offer', itemOffered: { '@type': 'Service', name: 'Membrane Recovery System', url: `${siteUrl}/services/membrane-recovery` } },
+      { '@type': 'Offer', itemOffered: { '@type': 'Service', name: 'Commercial TPO Roofing', url: `${siteUrl}/services/commercial-tpo-roofing` } },
+    ],
+  },
+};
+
+const webSiteSchema = {
+  '@context': 'https://schema.org',
+  '@type': 'WebSite',
+  '@id': `${siteUrl}/#website`,
+  url: siteUrl,
+  name: config.company.name,
+  description: config.seo.metaDescription,
+  publisher: { '@id': `${siteUrl}/#organization` },
+  potentialAction: {
+    '@type': 'SearchAction',
+    target: { '@type': 'EntryPoint', urlTemplate: `${siteUrl}/?s={search_term_string}` },
+    'query-input': 'required name=search_term_string',
+  },
+};
+
 export default function RootLayout({
   children,
 }: Readonly<{
@@ -84,6 +163,14 @@ export default function RootLayout({
     <html lang="en">
       <head>
         <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+        <script
+          type="application/ld+json"
+          dangerouslySetInnerHTML={{ __html: JSON.stringify(organizationSchema) }}
+        />
+        <script
+          type="application/ld+json"
+          dangerouslySetInnerHTML={{ __html: JSON.stringify(webSiteSchema) }}
+        />
       </head>
       <body className={`${poppins.variable} font-sans antialiased`} style={{ fontFamily: 'var(--font-poppins)' }}>
         <RecaptchaProvider>

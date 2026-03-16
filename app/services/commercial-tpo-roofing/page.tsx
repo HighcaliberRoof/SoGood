@@ -99,7 +99,7 @@ export default function CommercialTPORoofingPage() {
           { icon: 'award', text: '20+ Years Experience' },
           { icon: 'star', text: '5/5 Rated' },
         ]}
-        backgroundImage="/images/high-caliber/tpo-roofing.webp"
+        backgroundImage="/images/tpo-roofing.webp"
         backgroundPosition="center"
         phone={data.companyInfo.companyPhone}
       />
@@ -117,7 +117,7 @@ export default function CommercialTPORoofingPage() {
         title="Benefits of Commercial TPO Roofing"
         paragraphs={aboutParagraphs}
         features={aboutFeatures}
-        image="/images/high-caliber/tpo-roofing-9.webp"
+        image="/images/tpo-roofing-9.webp"
         phone={data.companyInfo.companyPhone}
       />
 
@@ -132,7 +132,7 @@ export default function CommercialTPORoofingPage() {
         title="What Our Customers Say"
         subtitle="See why property owners choose our TPO roofing services."
         testimonial={testimonial}
-        backgroundImage="/images/high-caliber/commercial-roof-project-10.webp"
+        backgroundImage="/images/commercial-roof-project-10.webp"
         phone={data.companyInfo.companyPhone}
       />
 
@@ -143,7 +143,7 @@ export default function CommercialTPORoofingPage() {
         features={data.whyChoose.features}
         trustBadge={data.whyChoose.trustBadge}
         reviewCount={data.whyChoose.reviewCount}
-        image="/images/high-caliber/tpo-roofing-4.webp"
+        image="/images/tpo-roofing-4.webp"
         phone={data.companyInfo.companyPhone}
         hideReviewOverlay
       />
@@ -163,7 +163,7 @@ export default function CommercialTPORoofingPage() {
       <FinalCTA
         title="Get a Free TPO Roofing Consultation Today"
         description="For premium commercial TPO roofing services at a great value, rely on High Caliber. Contact us for a free consultation and estimate. We're here for you 7 days a week."
-        backgroundImage="/images/sections/final-cta-bg.webp"
+        backgroundImage="/images/final-cta-bg.webp"
         phone={data.companyInfo.companyPhone}
       />
     </main>

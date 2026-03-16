@@ -3,4 +3,4 @@
 **keywords**: spray foam roofing, SPF roofing system, spray polyurethane foam, energy efficient roofing, commercial foam roofing, flat roof insulation, roof coating system, Spartanburg SC, Greenville SC, thermal remittance roofing
 **ogTitle**: Spray Foam Roofing System | High Caliber Roofs | Energy-Efficient & Durable
 **ogDescription**: Energy-efficient SPF roofing systems that reduce energy bills and provide 30+ years of protection. Serving SC, NC, GA & TN. Free consultations.
-**ogImage**: /images/heroes/hero-bg.webp
+**ogImage**: /images/commercial-roof-project-10.webp

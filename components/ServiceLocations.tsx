@@ -27,7 +27,7 @@ export default function ServiceLocations({
       <div
         className="absolute inset-0 z-0 bg-no-repeat bg-center bg-cover opacity-[0.03] pointer-events-none"
         style={{
-          backgroundImage: 'url(/images/high-caliber/service-area-map-sc-nc-ga-tn.webp)',
+          backgroundImage: 'url(/images/service-area-map-sc-nc-ga-tn.webp)',
         }}
       />
 

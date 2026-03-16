@@ -62,7 +62,7 @@ export default function ProcessSection({
         </motion.div>
 
         {/* Process Steps */}
-        <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-6 sm:gap-8 lg:gap-6 xl:gap-8 px-4 sm:px-0">
+        <div className={`grid grid-cols-1 sm:grid-cols-2 gap-6 sm:gap-8 lg:gap-6 xl:gap-8 px-4 sm:px-0 ${steps.length === 3 ? 'lg:grid-cols-3' : 'lg:grid-cols-4'}`}>
           {steps.map((step, index) => (
             <motion.div
               key={index}

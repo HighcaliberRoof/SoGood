@@ -15,24 +15,24 @@ export default function WorkPageClient({ data }: WorkPageClientProps) {
   const [currentImageIndex, setCurrentImageIndex] = useState(0);
 
   const projects = [
-    { image: '/images/high-caliber/membrane-recovery-after.webp', title: 'Membrane Recovery' },
-    { image: '/images/high-caliber/commercial-roofing-property.webp', title: 'Commercial Roofing' },
-    { image: '/images/high-caliber/commercial-roof-project-10.webp', title: 'Commercial Roof Project' },
-    { image: '/images/high-caliber/roof-coating-project-15.webp', title: 'Roof Coating Project' },
-    { image: '/images/high-caliber/metal-roof-coating-project.webp', title: 'Metal Roof Coating' },
-    { image: '/images/high-caliber/membrane-recovery-finish.webp', title: 'Membrane Recovery Finish' },
-    { image: '/images/high-caliber/membrane-recovery-roof-commercial.webp', title: 'Membrane Recovery' },
-    { image: '/images/high-caliber/new-roof-installation-nc.webp', title: 'New Roof Installation' },
-    { image: '/images/high-caliber/roof-coatings-nc.webp', title: 'Roof Coatings' },
-    { image: '/images/high-caliber/commercial-roof-5700.webp', title: 'Commercial Roof' },
-    { image: '/images/high-caliber/roof-restoration-7079.webp', title: 'Roof Restoration' },
-    { image: '/images/high-caliber/roof-repair-after.webp', title: 'Roof Repair' },
-    { image: '/images/high-caliber/white-roof-coating.webp', title: 'White Roof Coating' },
-    { image: '/images/high-caliber/commercial-roof-project-8733.webp', title: 'Commercial Roof Project' },
-    { image: '/images/high-caliber/commercial-roofing-nc.webp', title: 'Commercial Roofing NC' },
-    { image: '/images/high-caliber/warehouse-roofing-project.webp', title: 'Warehouse Roofing' },
-    { image: '/images/high-caliber/spartanburg-roofing.webp', title: 'Spartanburg Roofing' },
-    { image: '/images/high-caliber/commercial-roofing-project-1702.webp', title: 'Commercial Roofing Project' },
+    { image: '/images/membrane-recovery-after.webp', title: 'Membrane Recovery' },
+    { image: '/images/commercial-roofing-property.webp', title: 'Commercial Roofing' },
+    { image: '/images/commercial-roof-project-10.webp', title: 'Commercial Roof Project' },
+    { image: '/images/roof-coating-project-15.webp', title: 'Roof Coating Project' },
+    { image: '/images/metal-roof-coating-project.webp', title: 'Metal Roof Coating' },
+    { image: '/images/membrane-recovery-finish.webp', title: 'Membrane Recovery Finish' },
+    { image: '/images/membrane-recovery-roof-commercial.webp', title: 'Membrane Recovery' },
+    { image: '/images/new-roof-installation-nc.webp', title: 'New Roof Installation' },
+    { image: '/images/roof-coatings-nc.webp', title: 'Roof Coatings' },
+    { image: '/images/commercial-roof-5700.webp', title: 'Commercial Roof' },
+    { image: '/images/roof-restoration-7079.webp', title: 'Roof Restoration' },
+    { image: '/images/roof-repair-after.webp', title: 'Roof Repair' },
+    { image: '/images/white-roof-coating.webp', title: 'White Roof Coating' },
+    { image: '/images/commercial-roof-project-8733.webp', title: 'Commercial Roof Project' },
+    { image: '/images/commercial-roofing-nc.webp', title: 'Commercial Roofing NC' },
+    { image: '/images/warehouse-roofing-project.webp', title: 'Warehouse Roofing' },
+    { image: '/images/spartanburg-roofing.webp', title: 'Spartanburg Roofing' },
+    { image: '/images/commercial-roofing-project-1702.webp', title: 'Commercial Roofing Project' },
   ];
 
   const openLightbox = (index: number) => {
@@ -86,7 +86,7 @@ export default function WorkPageClient({ data }: WorkPageClientProps) {
       <Hero
         title="Our Work"
         subtitle={`Explore our portfolio of completed commercial roofing projects. See the quality and craftsmanship that sets us apart.`}
-        backgroundImage="/images/high-caliber/work-hero.webp"
+        backgroundImage="/images/work-hero.webp"
         phone={data.companyInfo.companyPhone}
         quoteLink="/contact"
         height="small"

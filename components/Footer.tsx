@@ -52,7 +52,7 @@ export default function Footer({
       <div
         className="absolute inset-0 bg-cover bg-center opacity-30"
         style={{
-          backgroundImage: 'url(/images/sections/footer-background-01-noise.webp)',
+          backgroundImage: 'url(/images/footer-background-01-noise.webp)',
           backgroundBlendMode: 'overlay',
         }}
       />

@@ -38,7 +38,7 @@
   "branding": {
     "logo": {
       "header": {
-        "path": "/images/high-caliber/high-caliber-logo.webp",
+        "path": "/images/high-caliber-logo.webp",
         "width": 300,
         "height": 146,
         "alt": "High Caliber Roofs Logo"
@@ -59,7 +59,7 @@
         "appleTouchIcon": ""
       }
     },
-    "footerBackground": "/images/sections/footer-background-01-noise.webp",
+    "footerBackground": "/images/footer-background-01-noise.webp",
     "colors": {
       "primary": "#2A2A2A",
       "accent": "#46EA00",
@@ -87,7 +87,7 @@
     "metaDescription": "Expert commercial roof restoration, repair, and coating services throughout South Carolina, North Carolina, Georgia & Tennessee. Metal roof restoration, spray foam roofing, membrane recovery systems. Free estimates available.",
     "keywords": "commercial roofing, commercial roof repair, commercial roof restoration, metal roof restoration, spray foam roofing, membrane recovery system, commercial TPO roofing, commercial roofing contractor, Spartanburg SC, Greenville SC, commercial roofing South Carolina",
     "ogImage": {
-      "url": "/images/heroes/hero-bg.webp",
+      "url": "/images/commercial-roof-project-10.webp",
       "width": 1200,
       "height": 630,
       "alt": "High Caliber Roofs - Commercial Roofing Specialists",
@@ -120,7 +120,7 @@
       "title": ""
     },
     "googleReviewBadge": {
-      "path": "/images/high-caliber/high-caliber-logo.webp",
+      "path": "/images/high-caliber-logo.webp",
       "rating": "5/5",
       "text": "5/5 Rated By Our Trusted Customers"
     },
@@ -134,9 +134,9 @@
   },
   "content": {
     "homeHero": {
-      "backgroundImage": "/images/heroes/founders-roofing-construction-hero-homepage.webp",
+      "backgroundImage": "",
       "title": "High Caliber Means\nHigh Quality Commercial Roofing",
-      "subtitle": "Trusted, Local Commercial Roofing Specialists",
+      "subtitle": "Trusted, local commercial roofing specialists serving SC, NC, GA & TN. Metal roof restoration, spray foam roofing, membrane recovery & more — backed by 20+ years of experience and a 5-star reputation.",
       "features": [],
       "ctaText": "GET A FREE ESTIMATE"
     },

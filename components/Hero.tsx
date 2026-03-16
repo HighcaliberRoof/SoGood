@@ -2,12 +2,12 @@ import Link from 'next/link';
 import QuoteButton from './QuoteButton';
 import Image from 'next/image';
 import { FontAwesomeIcon } from '@fortawesome/react-fontawesome';
-import { faClockRotateLeft, faAward, faClipboardCheck } from '@fortawesome/free-solid-svg-icons';
+import { faCalendarCheck, faAward, faClipboardCheck } from '@fortawesome/free-solid-svg-icons';
 
 interface HeroProps {
   title: string;
   subtitle: string;
-  backgroundImage: string;
+  backgroundImage?: string;
   backgroundVideo?: string;
   phone: string;
   quoteLink: string;
@@ -70,8 +70,8 @@ export default function Hero({
         <div className="flex flex-col md:flex-row justify-center items-center gap-2 sm:gap-3 md:gap-4 lg:gap-5 px-4 pb-8 sm:pb-12">
           {/* 24/7 Emergency Services */}
           <div className="flex items-center gap-2 sm:gap-3 text-white flex-shrink-0">
-            <FontAwesomeIcon icon={faClockRotateLeft} className="w-7 h-7 sm:w-8 sm:h-8 flex-shrink-0" />
-            <span className="text-base sm:text-lg font-medium whitespace-nowrap">24/7 Emergency Services</span>
+            <FontAwesomeIcon icon={faCalendarCheck} className="w-7 h-7 sm:w-8 sm:h-8 flex-shrink-0" />
+            <span className="text-base sm:text-lg font-medium whitespace-nowrap">Available 7 Days a Week</span>
           </div>
 
           {/* Platinum Certified Quality */}
@@ -173,7 +173,7 @@ export default function Hero({
               <div className="flex items-center gap-2 px-2 sm:px-4">
                 <div className="w-10 h-10 sm:w-14 sm:h-14 md:w-16 md:h-16 bg-white rounded-full flex items-center justify-center flex-shrink-0">
                   <Image
-                    src="/bbb_a_rating-removebg-preview-e1758780005476.png"
+                    src="/images/bbb-a-rating.png"
                     alt="BBB Accredited"
                     width={40}
                     height={40}

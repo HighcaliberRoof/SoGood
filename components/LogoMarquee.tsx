@@ -3,11 +3,11 @@
 import Image from 'next/image';
 
 const LOGOS = [
-  { src: '/images/high-caliber/partner-owens-corning.webp', alt: 'Partner logo' },
-  { src: '/images/high-caliber/conklin-logo.webp', alt: 'Conklin' },
-  { src: '/images/high-caliber/crrc-logo.webp', alt: 'CRRC' },
-  { src: '/images/high-caliber/energy-star-logo.webp', alt: 'Energy Star' },
-  { src: '/images/high-caliber/fm-approved-logo.webp', alt: 'FM Approved' },
+  { src: '/images/partner-owens-corning.webp', alt: 'Partner logo' },
+  { src: '/images/conklin-logo.webp', alt: 'Conklin' },
+  { src: '/images/crrc-logo.webp', alt: 'CRRC' },
+  { src: '/images/energy-star-logo.webp', alt: 'Energy Star' },
+  { src: '/images/fm-approved-logo.webp', alt: 'FM Approved' },
 ];
 
 interface LogoMarqueeProps {

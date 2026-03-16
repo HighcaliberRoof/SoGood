@@ -98,7 +98,7 @@ export default function MembraneRecoveryPage() {
           { icon: 'award', text: '20+ Years Experience' },
           { icon: 'star', text: '5/5 Rated' },
         ]}
-        backgroundImage="/images/high-caliber/membrane-recovery-after.webp"
+        backgroundImage="/images/membrane-recovery-after.webp"
         backgroundPosition="left center"
         phone={data.companyInfo.companyPhone}
       />
@@ -116,12 +116,12 @@ export default function MembraneRecoveryPage() {
         title="Signs of Roof Membrane Damage"
         paragraphs={aboutParagraphs}
         features={aboutFeatures}
-        image="/images/high-caliber/membrane-recovery-large.webp"
+        image="/images/membrane-recovery-large.webp"
         phone={data.companyInfo.companyPhone}
       />
 
       <ServiceProcess
-        title='The High Caliber Membrane Recovery "Process"'
+        title="Our Membrane Recovery Process"
         description="Our proven membrane recovery process ensures comprehensive protection and lasting results for your commercial roof."
         steps={processSteps}
         phone={data.companyInfo.companyPhone}
@@ -131,7 +131,7 @@ export default function MembraneRecoveryPage() {
         title="What Our Customers Say"
         subtitle="See why property owners choose our membrane recovery systems."
         testimonial={testimonial}
-        backgroundImage="/images/high-caliber/commercial-roof-project-10.webp"
+        backgroundImage="/images/commercial-roof-project-10.webp"
         phone={data.companyInfo.companyPhone}
       />
 
@@ -142,7 +142,7 @@ export default function MembraneRecoveryPage() {
         features={data.whyChoose.features}
         trustBadge={data.whyChoose.trustBadge}
         reviewCount={data.whyChoose.reviewCount}
-        image="/images/high-caliber/membrane-recovery-after-800x534.webp"
+        image="/images/membrane-recovery-after-800x534.webp"
         phone={data.companyInfo.companyPhone}
         hideReviewOverlay
       />
@@ -162,7 +162,7 @@ export default function MembraneRecoveryPage() {
       <FinalCTA
         title="Get a Free Roof Recovery Consultation Today"
         description="High Caliber Roofs has experts on the latest roof recovery system solutions. Schedule a free consultation and estimate today. We're here for you 7 days a week."
-        backgroundImage="/images/sections/final-cta-bg.webp"
+        backgroundImage="/images/final-cta-bg.webp"
         phone={data.companyInfo.companyPhone}
       />
     </main>
