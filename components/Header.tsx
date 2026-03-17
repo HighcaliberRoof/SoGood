@@ -53,7 +53,7 @@ export default function Header({
       <div className="bg-gradient-to-r from-[#1A1A1A] via-[#2D2D2D] to-[#1A1A1A] text-white">
         <div className="max-w-screen-2xl mx-auto px-4 py-3">
           <div className="flex flex-wrap items-center justify-between gap-4 text-base">
-            {/* Mobile: 24/7 Emergency + Phone */}
+            {/* Mobile: Phone */}
             <a
               href={`tel:${companyPhone}`}
               className="flex md:hidden items-center justify-center gap-2 w-full sm:w-auto"
@@ -65,7 +65,7 @@ export default function Header({
               >
                 <path d="M2 3a1 1 0 011-1h2.153a1 1 0 01.986.836l.74 4.435a1 1 0 01-.54 1.06l-1.548.773a11.037 11.037 0 006.105 6.105l.774-1.548a1 1 0 011.059-.54l4.435.74a1 1 0 01.836.986V17a1 1 0 01-1 1h-2C7.82 18 2 12.18 2 5V3z" />
               </svg>
-              <span className="font-medium">24/7 Emergency</span>
+              <span className="font-medium">Call Us</span>
               <span className="font-semibold">{companyPhone}</span>
             </a>
 
