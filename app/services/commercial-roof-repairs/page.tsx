@@ -86,14 +86,14 @@ export default function CommercialRoofRepairsPage() {
     <main>
       <ServicePageHero
         title="Commercial Roof Repairs"
-        description={`Fix small problems before they become more expensive. ${data.companyInfo.companyName} has the skills, product knowledge, and equipment to handle any commercial roof repair.`}
+        description={`A leak caught today costs a fraction of the damage it causes tomorrow. We respond fast, diagnose accurately, and fix it right the first time so your building, tenants, and budget stay protected.`}
         mobileDescription={[
-          'From ponding water to exposed seams, we handle all commercial roof repair needs across South Carolina, North Carolina, Georgia & Tennessee.',
+          'Leaks and damage don\'t wait. We respond fast to commercial roof repairs across SC, NC, GA & TN, diagnosing the problem and fixing it right the first time.',
         ]}
         bullets={[
-          'All commercial roofing systems serviced',
-          'Rapid response to emergency damage',
-          'Free inspection, no obligation',
+          'Available 7 days a week for fast response',
+          'All commercial roofing systems repaired',
+          'Free roof inspection, no obligation',
         ]}
         trustBadges={[
           { icon: 'shield', text: 'Licensed & Insured' },

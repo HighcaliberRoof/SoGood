@@ -287,6 +287,15 @@ Submitted from ${companyName} website
         );
       }
 
+      // Fire Zapier webhook (non-blocking — failure doesn't affect the response)
+      if (process.env.ZAPIER_WEBHOOK_URL) {
+        fetch(process.env.ZAPIER_WEBHOOK_URL, {
+          method: 'POST',
+          headers: { 'Content-Type': 'application/json' },
+          body: JSON.stringify({ name, email, phone, address, message, serviceType, googleAds }),
+        }).catch((err) => console.error('Zapier webhook error:', err));
+      }
+
       return NextResponse.json(
         { 
           message: 'Email sent successfully',

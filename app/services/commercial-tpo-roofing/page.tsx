@@ -85,13 +85,13 @@ export default function CommercialTPORoofingPage() {
     <main>
       <ServicePageHero
         title="Commercial TPO Roofing"
-        description={`Energy-efficient TPO roofing solutions for your commercial property. ${data.companyInfo.companyName} provides expert TPO installation, repair, and maintenance for flat and low-slope roofs.`}
+        description={`Flat roofs are the most vulnerable part of any commercial building. TPO gives you a single-ply membrane with heat-welded seams that won't split, crack, or let water in, installed by a crew that's done it hundreds of times.`}
         mobileDescription={[
-          'Professional TPO roofing installation and repair for commercial properties. Energy-efficient, durable, and cost-effective solutions for flat and low-slope roofs.',
+          'Flat roofs fail when seams fail. Our TPO installations use heat-welded seams and Energy Star rated membranes built to handle the heat, rain, and UV your building takes every day.',
         ]}
         bullets={[
-          'Energy Star rated materials',
-          'Heat-welded seams for leak protection',
+          'Heat-welded seams with no adhesives that fail over time',
+          'Energy Star rated, lowers cooling costs',
           'Free consultation, no obligation',
         ]}
         trustBadges={[

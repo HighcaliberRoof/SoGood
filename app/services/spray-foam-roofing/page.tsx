@@ -85,13 +85,13 @@ export default function SprayFoamRoofingPage() {
     <main>
       <ServicePageHero
         title="Spray Foam Roofing System"
-        description={`Let us install a protective barrier against nature's forces. ${data.companyInfo.companyName}'s SPF roofing systems reduce energy bills, eliminate leaks, and provide 30+ years of protection.`}
+        description={`High energy bills and recurring leaks aren't a maintenance problem. They're a roofing problem. Our SPF systems seal your building completely, cut energy costs, and can be applied directly over your existing roof with no tear-off.`}
         mobileDescription={[
-          'Energy-efficient spray polyurethane foam roofing systems that reduce energy costs, eliminate leaks, and can be applied directly over your existing roof.',
+          'Stop paying for energy your roof is letting escape. Our spray foam systems eliminate leaks and reduce energy costs, applied right over your existing roof with no tear-off needed.',
         ]}
         bullets={[
-          'Over 30 years of protection',
-          'Applies over existing roofing material',
+          'Cuts energy costs with 85%+ thermal reflectance',
+          'Seamless seal with no seams and no leaks',
           'Free consultation, no obligation',
         ]}
         trustBadges={[

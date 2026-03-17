@@ -83,13 +83,13 @@ export default function MetalRoofRestorationPage() {
     <main>
       <ServicePageHero
         title="Metal Roof Restoration"
-        description={`Keep your metal roof resilient. ${data.companyInfo.companyName} performs metal roof restorations that provide moisture resistance, rust mitigation, and longer life to your building's most important component.`}
+        description={`Replacing a metal roof costs far more than restoring it, and most metal roofs don't need to be replaced. We stop rust, seal leaks, and extend your roof's life by decades, backed by up to 18-year non-prorated warranties.`}
         mobileDescription={[
-          'Professional metal roof restoration with our proven 3-step process. UL Class A fire rating, Energy Star approved, 85-87% reflective ratings, and 10-18 year non-prorated warranties.',
+          'Don\'t replace your metal roof. Restore it. We stop rust, seal leaks, and add decades of life at a fraction of replacement cost. Up to 18-year non-prorated warranties included.',
         ]}
         bullets={[
-          'Proven 3-step restoration process',
-          '10-18 year non-prorated warranties',
+          'Fraction of the cost of full replacement',
+          'Up to 18-year non-prorated warranty',
           'Free inspection, no obligation',
         ]}
         trustBadges={[

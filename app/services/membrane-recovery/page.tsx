@@ -84,13 +84,13 @@ export default function MembraneRecoveryPage() {
     <main>
       <ServicePageHero
         title="Membrane Recovery System"
-        description={`A practical approach that adds longevity to your roof. ${data.companyInfo.companyName} can install a new membrane coating system over your existing roof for a fraction of the cost of replacement.`}
+        description={`If your roof is leaking but doesn't need full replacement, a membrane recovery system is the smart move. We install a new protective membrane over your existing roof with the same protection, no tear-off, and significantly lower cost.`}
         mobileDescription={[
-          'Cost-effective membrane recovery systems that extend the life of your commercial roof. New coatings over your existing roof to prevent leaks and reduce costs.',
+          'Not every leaking roof needs to be replaced. A membrane recovery system gives your building a fresh protective layer over the existing roof for a fraction of replacement cost.',
         ]}
         bullets={[
-          'Cost-effective alternative to replacement',
-          'Extends roof life significantly',
+          'Avoids costly tear-off and disposal',
+          'Extends roof life by 15–20 years',
           'Free consultation, no obligation',
         ]}
         trustBadges={[
