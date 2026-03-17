@@ -152,42 +152,8 @@ export default function Header({
       <nav className="bg-white text-[#1A1A1A] relative">
         <div className="max-w-screen-2xl mx-auto px-4 sm:px-6">
           <div className="relative flex items-center h-20 sm:h-24 lg:h-28">
-            {/* Mobile Menu Button - Left */}
-            <button
-              className="lg:hidden text-[#1A1A1A] p-2"
-              onClick={() => setMobileMenuOpen(!mobileMenuOpen)}
-              aria-label="Toggle menu"
-            >
-              {mobileMenuOpen ? (
-                <svg
-                  className="w-6 h-6"
-                  fill="none"
-                  stroke="currentColor"
-                  viewBox="0 0 24 24"
-                >
-                  <path
-                    strokeLinecap="round"
-                    strokeLinejoin="round"
-                    strokeWidth={2}
-                    d="M6 18L18 6M6 6l12 12"
-                  />
-                </svg>
-              ) : (
-                <svg
-                  className="w-6 h-6"
-                  fill="none"
-                  stroke="currentColor"
-                  viewBox="0 0 24 24"
-                >
-                  <path
-                    strokeLinecap="round"
-                    strokeLinejoin="round"
-                    strokeWidth={2}
-                    d="M4 6h16M4 12h16M4 18h16"
-                  />
-                </svg>
-              )}
-            </button>
+            {/* Mobile Left Placeholder */}
+            <div className="lg:hidden w-10"></div>
 
             {/* Desktop Navigation - Centered Layout */}
             <div className="hidden lg:flex flex-1 items-center">
@@ -338,15 +304,29 @@ export default function Header({
               </Link>
             </div>
 
-            {/* Placeholder for mobile right side */}
-            <div className="lg:hidden w-10"></div>
+            {/* Mobile Menu Button - Right */}
+            <button
+              className="lg:hidden text-[#1A1A1A] p-2 ml-auto"
+              onClick={() => setMobileMenuOpen(!mobileMenuOpen)}
+              aria-label="Toggle menu"
+            >
+              {mobileMenuOpen ? (
+                <svg className="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                  <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M6 18L18 6M6 6l12 12" />
+                </svg>
+              ) : (
+                <svg className="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                  <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M4 6h16M4 12h16M4 18h16" />
+                </svg>
+              )}
+            </button>
           </div>
         </div>
 
         {/* Mobile Menu */}
         {mobileMenuOpen && (
-          <div className="lg:hidden absolute top-full left-0 right-0 bg-white border-t border-gray-200 z-50 shadow-xl">
-            <div className="max-h-[calc(100vh-120px)] overflow-y-auto">
+          <div className="lg:hidden fixed top-0 right-0 h-full w-72 bg-white border-l border-gray-200 z-50 shadow-xl">
+            <div className="max-h-full overflow-y-auto">
               <div className="border-b border-gray-200">
                 <Link
                   href="/"
