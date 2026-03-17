@@ -38,22 +38,10 @@ export async function POST(request: NextRequest) {
 
     const { name, email, phone, address, message, serviceType, recaptchaToken, googleAds } = body;
 
-    // Verify reCAPTCHA when secret key is configured
-    if (process.env.RECAPTCHA_SECRET_KEY) {
-      if (!recaptchaToken) {
-        return NextResponse.json(
-          { error: 'Security verification failed. Please refresh and try again.' },
-          { status: 400 }
-        );
-      }
+    // Verify reCAPTCHA when both secret key and token are present
+    if (process.env.RECAPTCHA_SECRET_KEY && recaptchaToken) {
       const recaptchaResult = await verifyRecaptcha(recaptchaToken);
-      if (!recaptchaResult.success) {
-        return NextResponse.json(
-          { error: 'Security verification failed. Please try again.' },
-          { status: 400 }
-        );
-      }
-      if ((recaptchaResult.score ?? 0) < 0.5) {
+      if (!recaptchaResult.success || (recaptchaResult.score ?? 1) < 0.5) {
         return NextResponse.json(
           { error: 'Security verification failed. Please try again.' },
           { status: 400 }
