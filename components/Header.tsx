@@ -327,7 +327,7 @@ export default function Header({
                     alt={logoAlt}
                     width={150}
                     height={45}
-                    className="h-5 w-auto object-contain"
+                    className="h-8 w-auto object-contain"
                     priority
                   />
                 ) : (

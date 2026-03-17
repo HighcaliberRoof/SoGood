@@ -215,7 +215,7 @@ export default function Footer({
         {/* Bottom Bar */}
         <div className="mt-12 pt-8 border-t border-gray-800 flex flex-col md:flex-row justify-between items-center gap-4 text-sm text-gray-400">
           {/* Mobile: Legal pages above, copyright centered below */}
-          <div className="flex items-center gap-6 order-1 md:order-2">
+          <div className="flex items-center gap-6 order-1 md:order-2 text-xs md:text-sm">
             {socialMedia.googleReviewLink && (
               <a
                 href={socialMedia.googleReviewLink}

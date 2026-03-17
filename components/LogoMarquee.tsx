@@ -17,7 +17,7 @@ interface LogoMarqueeProps {
 
 export default function LogoMarquee({ variant = 'marquee', compactTop }: LogoMarqueeProps) {
   if (variant === 'static') {
-    const topPadding = compactTop ? 'pt-12 sm:pt-16' : 'pt-20 sm:pt-24';
+    const topPadding = compactTop ? 'pt-8 sm:pt-16' : 'pt-10 sm:pt-24';
     return (
       <section className={`${topPadding} pb-0 bg-white overflow-hidden`}>
         <div className="max-w-7xl mx-auto px-4 w-full">

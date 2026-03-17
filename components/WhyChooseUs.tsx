@@ -203,7 +203,7 @@ export default function WhyChooseUs({
                         ))}
                       </div>
                     </div>
-                    <p className="text-xs text-gray-500 leading-tight">Based on 60+ Google reviews</p>
+                    <p className="text-xs text-gray-500 leading-tight">Based on 40+ Google reviews</p>
                   </div>
                 </motion.div>
               </>

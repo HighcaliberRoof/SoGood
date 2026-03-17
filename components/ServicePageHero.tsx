@@ -204,11 +204,11 @@ export default function ServicePageHero({
                 initial={{ opacity: 0, y: 20 }}
                 animate={isInView ? { opacity: 1, y: 0 } : { opacity: 0, y: 20 }}
                 transition={{ duration: 0.6, delay: 0.3, ease: 'easeOut' }}
-                className="flex lg:hidden flex-col items-center gap-2 sm:gap-3 px-4 pb-3 sm:pb-8"
+                className="flex lg:hidden flex-col items-center gap-2 sm:gap-3 px-4 pb-7 sm:pb-8"
               >
                 <div className="flex items-center gap-2 sm:gap-3 text-white flex-shrink-0">
                   <FontAwesomeIcon icon={faClockRotateLeft} className="w-7 h-7 sm:w-8 sm:h-8 flex-shrink-0" />
-                  <span className="text-base sm:text-lg font-medium whitespace-nowrap">24/7 Emergency Services</span>
+                  <span className="text-base sm:text-lg font-medium whitespace-nowrap">Available 7 Days a Week</span>
                 </div>
                 <div className="flex items-center gap-2 sm:gap-3 text-white flex-shrink-0">
                   <FontAwesomeIcon icon={faAward} className="w-7 h-7 sm:w-8 sm:h-8 flex-shrink-0" />
@@ -270,7 +270,7 @@ export default function ServicePageHero({
               >
                 <div className="flex items-center gap-2 sm:gap-3 lg:gap-4 text-white flex-shrink-0">
                   <FontAwesomeIcon icon={faClockRotateLeft} className="w-7 h-7 sm:w-8 sm:h-8 flex-shrink-0" />
-                  <span className="text-sm sm:text-base font-medium whitespace-nowrap">24/7 Emergency Services</span>
+                  <span className="text-sm sm:text-base font-medium whitespace-nowrap">Available 7 Days a Week</span>
                 </div>
                 <div className="flex items-center gap-2 sm:gap-3 lg:gap-4 text-white flex-shrink-0">
                   <FontAwesomeIcon icon={faAward} className="w-7 h-7 sm:w-8 sm:h-8 flex-shrink-0" />
