@@ -152,8 +152,25 @@ export default function Header({
       <nav className="bg-white text-[#1A1A1A] relative">
         <div className="max-w-screen-2xl mx-auto px-4 sm:px-6">
           <div className="relative flex items-center h-20 sm:h-24 lg:h-28">
-            {/* Mobile Left Placeholder */}
-            <div className="lg:hidden w-10"></div>
+            {/* Mobile Logo - Left */}
+            <div className="lg:hidden">
+              <Link href="/">
+                {logoPath ? (
+                  <Image
+                    src={logoPath}
+                    alt={logoAlt}
+                    width={150}
+                    height={45}
+                    className="h-8 w-auto object-contain"
+                    priority
+                  />
+                ) : (
+                  <span className="text-[#1A1A1A] font-bold text-sm uppercase tracking-wide whitespace-nowrap">
+                    {companyName}
+                  </span>
+                )}
+              </Link>
+            </div>
 
             {/* Desktop Navigation - Centered Layout */}
             <div className="hidden lg:flex flex-1 items-center">
@@ -284,25 +301,6 @@ export default function Header({
               </QuoteButton>
             </div>
 
-            {/* Mobile Logo - Centered */}
-            <div className="lg:hidden absolute left-1/2 -translate-x-1/2">
-              <Link href="/">
-                {logoPath ? (
-                  <Image
-                    src={logoPath}
-                    alt={logoAlt}
-                    width={150}
-                    height={45}
-                    className="h-8 w-auto object-contain"
-                    priority
-                  />
-                ) : (
-                  <span className="text-[#1A1A1A] font-bold text-sm uppercase tracking-wide whitespace-nowrap">
-                    {companyName}
-                  </span>
-                )}
-              </Link>
-            </div>
 
             {/* Mobile Menu Button - Right */}
             <button
