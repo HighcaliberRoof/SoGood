@@ -63,7 +63,7 @@ main, section {
   right: 0;
   z-index: 99999;
   background: #46EA00;
-  color: white;
+  color: white !important;
   font-weight: bold;
   font-size: 1rem;
   text-transform: uppercase;
@@ -78,6 +78,7 @@ main, section {
   margin: 0;
   padding: 0;
   line-height: 1;
+  color: white !important;
 }
 
 @media (min-width: 1024px) {

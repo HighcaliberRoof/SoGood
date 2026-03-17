@@ -325,6 +325,17 @@ export default function Header({
         {mobileMenuOpen && (
           <div className="lg:hidden fixed top-0 right-0 h-full w-full bg-white border-l border-gray-200 z-50 shadow-xl">
             <div className="max-h-full overflow-y-auto">
+              <div className="flex items-center justify-end px-6 py-4 border-b border-gray-200">
+                <button
+                  onClick={() => setMobileMenuOpen(false)}
+                  aria-label="Close menu"
+                  className="text-[#1A1A1A] p-1"
+                >
+                  <svg className="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                    <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M6 18L18 6M6 6l12 12" />
+                  </svg>
+                </button>
+              </div>
               <div className="border-b border-gray-200">
                 <Link
                   href="/"
