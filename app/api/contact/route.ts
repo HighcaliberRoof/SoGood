@@ -70,7 +70,6 @@ export async function POST(request: NextRequest) {
         phone,
         address: address ? escapeHtml(address) : '',
         message: message ? escapeHtml(message) : '',
-        serviceType: serviceType ? escapeHtml(serviceType) : '',
         googleAds: googleAds || {},
       }),
     });

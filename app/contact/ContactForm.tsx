@@ -75,6 +75,16 @@ export default function ContactForm({ onSuccess }: ContactFormProps) {
     }
   };
 
+  if (submitStatus === 'success') {
+    return (
+      <div className="text-center py-8">
+        <div className="text-[#46EA00] text-5xl mb-4">✓</div>
+        <p className="text-gray-900 font-bold text-xl mb-2">Thank You!</p>
+        <p className="text-gray-600 text-base">Someone from our team will be reaching out to you shortly.</p>
+      </div>
+    );
+  }
+
   return (
     <form onSubmit={handleSubmit} className="space-y-4">
       <input
@@ -110,9 +120,6 @@ export default function ContactForm({ onSuccess }: ContactFormProps) {
         rows={4}
         className="w-full px-4 py-3 bg-gray-100 border-0 rounded-[12px] shadow-sm focus:ring-2 focus:ring-[#46EA00] outline-none transition-all resize-none text-gray-800 placeholder:text-gray-500"
       />
-      {submitStatus === 'success' && (
-        <p className="text-green-600 text-sm text-center">Thank you for reaching out! Someone from our team will be reaching out shortly.</p>
-      )}
       {submitStatus === 'error' && (
         <p className="text-red-600 text-sm text-center">
           {errorMessage || 'Something went wrong. Please try again or call us.'}
