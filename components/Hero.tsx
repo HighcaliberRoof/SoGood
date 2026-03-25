@@ -62,12 +62,12 @@ export default function Hero({
         <h1 className="text-[28px] sm:text-[38px] md:text-[48px] lg:text-[60px] font-bold text-white mb-4 leading-tight whitespace-pre-line">
           {title}
         </h1>
-        <p className="text-lg md:text-xl text-white/90 mb-8 max-w-3xl mx-auto">
+        <p className="text-lg md:text-xl text-white/90 mb-4 sm:mb-8 max-w-3xl mx-auto">
           {subtitle}
         </p>
 
         {/* Credibility Badges (USPs) - stacked on mobile, row on md+ */}
-        <div className="flex flex-col md:flex-row justify-center items-center gap-2 sm:gap-3 md:gap-4 lg:gap-5 px-4 pb-3 sm:pb-8">
+        <div className="flex flex-col md:flex-row justify-center items-center gap-2 sm:gap-3 md:gap-4 lg:gap-5 px-4 pb-6 sm:pb-8">
           {/* 24/7 Emergency Services */}
           <div className="flex items-center gap-2 sm:gap-3 text-white flex-shrink-0">
             <FontAwesomeIcon icon={faCalendarCheck} className="w-7 h-7 sm:w-8 sm:h-8 flex-shrink-0" />

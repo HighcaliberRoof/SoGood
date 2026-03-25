@@ -192,11 +192,11 @@ export default function ServicePageHero({
                 {title}
               </h1>
               {mobileDescription ? (
-                <p className="lg:hidden text-white/90 text-base mb-8 max-w-3xl mx-auto">
+                <p className="lg:hidden text-white/90 text-base mb-4 sm:mb-8 max-w-3xl mx-auto">
                   {mobileDescription.join(' ')}
                 </p>
               ) : (
-                <p className="lg:hidden text-white/90 text-base mb-8 max-w-3xl mx-auto">
+                <p className="lg:hidden text-white/90 text-base mb-4 sm:mb-8 max-w-3xl mx-auto">
                   {description}
                 </p>
               )}
