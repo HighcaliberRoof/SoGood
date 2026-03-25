@@ -3,4 +3,4 @@
 **keywords**: metal roof restoration, commercial metal roof repair, metal roof coating, metal roof seam repair, rust prevention, metal roof waterproofing, standing seam restoration, R-panel restoration, Spartanburg SC, Greenville SC
 **ogTitle**: Metal Roof Restoration | High Caliber Roofs | Extend Your Roof's Life
 **ogDescription**: Professional metal roof restoration with our proven 7-step process. 10-18 year warranties. Serving SC, NC, GA & TN. Free inspections.
-**ogImage**: /images/commercial-roof-project-10.webp
+**ogImage**: /images/commercial-roofing-project-spartanburg-sc.webp

@@ -133,7 +133,7 @@ export default function CommercialRoofRepairsPage() {
         title="What Our Customers Say"
         subtitle="See why property owners trust us for their commercial roofing needs."
         testimonial={testimonial}
-        backgroundImage="/images/commercial-roof-project-10.webp"
+        backgroundImage="/images/commercial-roofing-project-spartanburg-sc.webp"
         phone={data.companyInfo.companyPhone}
       />
 

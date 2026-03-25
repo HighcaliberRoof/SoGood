@@ -59,7 +59,7 @@
         "appleTouchIcon": ""
       }
     },
-    "footerBackground": "/images/footer-background-01-noise.webp",
+    "footerBackground": "/images/footer-background-texture.webp",
     "colors": {
       "primary": "#2A2A2A",
       "accent": "#46EA00",
@@ -87,7 +87,7 @@
     "metaDescription": "Expert commercial roof restoration, repair, and coating services throughout South Carolina, North Carolina, Georgia & Tennessee. Metal roof restoration, spray foam roofing, membrane recovery systems. Free estimates available.",
     "keywords": "commercial roofing, commercial roof repair, commercial roof restoration, metal roof restoration, spray foam roofing, membrane recovery system, commercial TPO roofing, commercial roofing contractor, Spartanburg SC, Greenville SC, commercial roofing South Carolina",
     "ogImage": {
-      "url": "/images/commercial-roof-project-10.webp",
+      "url": "/images/commercial-roofing-project-spartanburg-sc.webp",
       "width": 1200,
       "height": 630,
       "alt": "High Caliber Roofs - Commercial Roofing Specialists",
@@ -126,7 +126,7 @@
     },
     "googleReviewLink": "https://search.google.com/local/writereview?placeid=ChIJpxSRFJtzV4gR0ZcjEGeC-l4",
     "socialMedia": {
-      "facebook": "",
+      "facebook": "https://www.facebook.com/highcaliberroofs/",
       "instagram": "https://www.instagram.com/high_caliber_roofs/",
       "twitter": "",
       "linkedin": ""

@@ -131,7 +131,7 @@ export default function MembraneRecoveryPage() {
         title="What Our Customers Say"
         subtitle="See why property owners choose our membrane recovery systems."
         testimonial={testimonial}
-        backgroundImage="/images/commercial-roof-project-10.webp"
+        backgroundImage="/images/commercial-roofing-project-spartanburg-sc.webp"
         phone={data.companyInfo.companyPhone}
       />
 
@@ -142,7 +142,7 @@ export default function MembraneRecoveryPage() {
         features={data.whyChoose.features}
         trustBadge={data.whyChoose.trustBadge}
         reviewCount={data.whyChoose.reviewCount}
-        image="/images/membrane-recovery-after-800x534.webp"
+        image="/images/membrane-recovery-roofing-system-after.webp"
         phone={data.companyInfo.companyPhone}
         hideReviewOverlay
       />

@@ -3,4 +3,4 @@
 **keywords**: privacy policy, High Caliber Roofs privacy, data protection, personal information
 **ogTitle**: Privacy Policy | High Caliber Roofs
 **ogDescription**: Privacy policy for High Caliber Roofs. Learn how we protect your personal information.
-**ogImage**: /images/commercial-roof-project-10.webp
+**ogImage**: /images/commercial-roofing-project-spartanburg-sc.webp

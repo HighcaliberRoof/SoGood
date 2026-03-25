@@ -99,7 +99,7 @@ export default function SprayFoamRoofingPage() {
           { icon: 'award', text: '20+ Years Experience' },
           { icon: 'star', text: '5/5 Rated' },
         ]}
-        backgroundImage="/images/home-about.webp"
+        backgroundImage="/images/high-caliber-roofs-commercial-roofing-team.webp"
         backgroundPosition="center"
         phone={data.companyInfo.companyPhone}
       />
@@ -133,7 +133,7 @@ export default function SprayFoamRoofingPage() {
         title="What Our Customers Say"
         subtitle="See why property owners choose our spray foam roofing systems."
         testimonial={testimonial}
-        backgroundImage="/images/commercial-roof-project-10.webp"
+        backgroundImage="/images/commercial-roofing-project-spartanburg-sc.webp"
         phone={data.companyInfo.companyPhone}
       />
 

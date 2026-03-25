@@ -32,7 +32,7 @@ export default function ContactPage() {
       <Hero
         title="Contact Us"
         subtitle={`Get in touch with ${data.companyInfo.companyName} for all your roofing needs. We're here to help with free estimates, emergency services, and expert advice.`}
-        backgroundImage="/images/roofing_commercial_nc.webp"
+        backgroundImage="/images/commercial-roofing-north-carolina.webp"
         backgroundPosition="center 30%"
         phone={data.companyInfo.companyPhone}
         quoteLink="#contact-form"

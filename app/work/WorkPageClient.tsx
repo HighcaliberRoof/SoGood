@@ -17,22 +17,22 @@ export default function WorkPageClient({ data }: WorkPageClientProps) {
   const projects = [
     { image: '/images/membrane-recovery-after.webp', title: 'Membrane Recovery' },
     { image: '/images/commercial-roofing-property.webp', title: 'Commercial Roofing' },
-    { image: '/images/commercial-roof-project-10.webp', title: 'Commercial Roof Project' },
-    { image: '/images/roof-coating-project-15.webp', title: 'Roof Coating Project' },
+    { image: '/images/commercial-roofing-project-spartanburg-sc.webp', title: 'Commercial Roof Project' },
+    { image: '/images/commercial-roof-coating-project-sc.webp', title: 'Roof Coating Project' },
     { image: '/images/metal-roof-coating-project.webp', title: 'Metal Roof Coating' },
     { image: '/images/membrane-recovery-finish.webp', title: 'Membrane Recovery Finish' },
     { image: '/images/membrane-recovery-roof-commercial.webp', title: 'Membrane Recovery' },
     { image: '/images/new-roof-installation-nc.webp', title: 'New Roof Installation' },
     { image: '/images/roof-coatings-nc.webp', title: 'Roof Coatings' },
-    { image: '/images/commercial-roof-5700.webp', title: 'Commercial Roof' },
-    { image: '/images/roof-restoration-7079.webp', title: 'Roof Restoration' },
+    { image: '/images/commercial-roof-restoration-spartanburg-sc.webp', title: 'Commercial Roof' },
+    { image: '/images/commercial-roof-restoration-after-sc.webp', title: 'Roof Restoration' },
     { image: '/images/roof-repair-after.webp', title: 'Roof Repair' },
     { image: '/images/white-roof-coating.webp', title: 'White Roof Coating' },
-    { image: '/images/commercial-roof-project-8733.webp', title: 'Commercial Roof Project' },
+    { image: '/images/commercial-roof-repair-project-south-carolina.webp', title: 'Commercial Roof Project' },
     { image: '/images/commercial-roofing-nc.webp', title: 'Commercial Roofing NC' },
     { image: '/images/warehouse-roofing-project.webp', title: 'Warehouse Roofing' },
-    { image: '/images/spartanburg-roofing.webp', title: 'Spartanburg Roofing' },
-    { image: '/images/commercial-roofing-project-1702.webp', title: 'Commercial Roofing Project' },
+    { image: '/images/spartanburg-sc-commercial-roofing.webp', title: 'Spartanburg Roofing' },
+    { image: '/images/commercial-roofing-contractor-south-carolina.webp', title: 'Commercial Roofing Project' },
   ];
 
   const openLightbox = (index: number) => {
@@ -86,7 +86,7 @@ export default function WorkPageClient({ data }: WorkPageClientProps) {
       <Hero
         title="Our Work"
         subtitle={`Explore our portfolio of completed commercial roofing projects. See the quality and craftsmanship that sets us apart.`}
-        backgroundImage="/images/work-hero.webp"
+        backgroundImage="/images/high-caliber-roofs-projects-portfolio.webp"
         phone={data.companyInfo.companyPhone}
         quoteLink="/contact"
         height="small"

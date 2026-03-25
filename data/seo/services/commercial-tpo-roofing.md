@@ -3,4 +3,4 @@
 **keywords**: commercial TPO roofing, TPO roof installation, TPO roof repair, thermoplastic polyolefin roofing, single ply roofing, commercial flat roof, energy efficient commercial roofing, Spartanburg SC, Greenville SC, TPO membrane
 **ogTitle**: Commercial TPO Roofing | High Caliber Roofs | Energy-Efficient Solutions
 **ogDescription**: Professional TPO roofing for commercial properties. Energy-efficient, durable, and cost-effective. Serving SC, NC, GA & TN. Free consultations.
-**ogImage**: /images/commercial-roof-project-10.webp
+**ogImage**: /images/commercial-roofing-project-spartanburg-sc.webp

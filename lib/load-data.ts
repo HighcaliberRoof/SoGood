@@ -540,7 +540,7 @@ export function loadSiteData(): SiteData {
       hero: {
         title: `We Have a Solution for Your Roofing Needs`,
         subtitle: `Carolina's trusted source for commercial roofing. Quality, integrity, and protecting your property investment are our foundation.`,
-        backgroundImage: '/images/spartanburg_roofing.webp',
+        backgroundImage: '/images/spartanburg-roofing.webp',
         primaryButtonText: 'REQUEST A CONSULTATION',
         primaryButtonLink: '/contact',
         secondaryButtonText: 'CALL US TODAY',

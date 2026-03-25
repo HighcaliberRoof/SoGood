@@ -97,7 +97,7 @@ export default function MetalRoofRestorationPage() {
           { icon: 'award', text: '20+ Years Experience' },
           { icon: 'star', text: '5/5 Rated' },
         ]}
-        backgroundImage="/images/metal-roof-restoration-7.webp"
+        backgroundImage="/images/metal-roof-restoration-commercial-sc.webp"
         backgroundPosition="center bottom"
         phone={data.companyInfo.companyPhone}
       />
@@ -115,7 +115,7 @@ export default function MetalRoofRestorationPage() {
         title="Signs of Metal Roof Damage"
         paragraphs={aboutParagraphs}
         features={aboutFeatures}
-        image="/images/roof-restoration-8619.webp"
+        image="/images/commercial-roof-restoration-spartanburg.webp"
         phone={data.companyInfo.companyPhone}
       />
 
@@ -130,7 +130,7 @@ export default function MetalRoofRestorationPage() {
         title="What Our Customers Say"
         subtitle="See why property owners trust us for metal roof restoration."
         testimonial={testimonial}
-        backgroundImage="/images/commercial-roof-project-10.webp"
+        backgroundImage="/images/commercial-roofing-project-spartanburg-sc.webp"
         phone={data.companyInfo.companyPhone}
       />
 

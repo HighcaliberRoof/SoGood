@@ -3,4 +3,4 @@
 **keywords**: commercial roofing projects, roof restoration portfolio, metal roof restoration projects, spray foam roofing projects, commercial roof repair work, High Caliber Roofs projects
 **ogTitle**: Recent Commercial Roofing Projects | High Caliber Roofs
 **ogDescription**: See our recent commercial roofing projects across SC, NC, GA & TN. Quality roof restorations, repairs, and coating installations.
-**ogImage**: /images/commercial-roof-project-10.webp
+**ogImage**: /images/commercial-roofing-project-spartanburg-sc.webp

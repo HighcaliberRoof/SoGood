@@ -117,7 +117,7 @@ export default function CommercialTPORoofingPage() {
         title="Benefits of Commercial TPO Roofing"
         paragraphs={aboutParagraphs}
         features={aboutFeatures}
-        image="/images/tpo-roofing-9.webp"
+        image="/images/tpo-roofing-installation-south-carolina.webp"
         phone={data.companyInfo.companyPhone}
       />
 
@@ -132,7 +132,7 @@ export default function CommercialTPORoofingPage() {
         title="What Our Customers Say"
         subtitle="See why property owners choose our TPO roofing services."
         testimonial={testimonial}
-        backgroundImage="/images/commercial-roof-project-10.webp"
+        backgroundImage="/images/commercial-roofing-project-spartanburg-sc.webp"
         phone={data.companyInfo.companyPhone}
       />
 
@@ -143,7 +143,7 @@ export default function CommercialTPORoofingPage() {
         features={data.whyChoose.features}
         trustBadge={data.whyChoose.trustBadge}
         reviewCount={data.whyChoose.reviewCount}
-        image="/images/tpo-roofing-4.webp"
+        image="/images/commercial-tpo-roofing-project-sc.webp"
         phone={data.companyInfo.companyPhone}
         hideReviewOverlay
       />

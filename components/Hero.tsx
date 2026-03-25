@@ -173,7 +173,7 @@ export default function Hero({
               <div className="flex items-center gap-1.5 sm:gap-2 px-1 sm:px-4">
                 <div className="w-8 h-8 sm:w-14 sm:h-14 md:w-16 md:h-16 bg-white rounded-full flex items-center justify-center flex-shrink-0">
                   <Image
-                    src="/images/bbb-a-rating.png"
+                    src="/images/bbb-accredited-a-plus-rating.webp"
                     alt="BBB Accredited"
                     width={40}
                     height={40}

@@ -3,4 +3,4 @@
 **keywords**: membrane recovery system, roof recovery, commercial roof coating, membrane restoration, roof overlay system, EPDM recovery, TPO recovery, PVC roof coating, Spartanburg SC, Greenville SC, Conklin membrane coating
 **ogTitle**: Membrane Recovery System | High Caliber Roofs | Extend Roof Life Affordably
 **ogDescription**: Cost-effective membrane recovery systems that extend your commercial roof's life. No tear-off required. Serving SC, NC, GA & TN.
-**ogImage**: /images/commercial-roof-project-10.webp
+**ogImage**: /images/commercial-roofing-project-spartanburg-sc.webp
