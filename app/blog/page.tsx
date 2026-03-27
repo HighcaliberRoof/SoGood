@@ -14,7 +14,7 @@ export default function BlogPage() {
       <Hero
         title={'Roofing Insights & Updates'}
         subtitle="Practical guidance for property managers and building owners—maintenance tips, system overviews, and news from our crew across the Southeast."
-        backgroundImage="/images/commercial-roofing-north-carolina.webp"
+        backgroundImage="/images/commercial-tpo-roof-blog-hero.webp"
         backgroundPosition="center 30%"
         phone={data.companyInfo.companyPhone}
         quoteLink="/contact"

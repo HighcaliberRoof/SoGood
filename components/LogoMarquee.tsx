@@ -25,18 +25,18 @@ type LogoEntry = {
 /** Fixed display order (left → right on large screens). */
 const LOGOS: LogoEntry[] = [
   {
-    src: '/images/american-weatherstar-logo-web-1.png',
+    src: '/images/american-weatherstar-logo.webp',
     alt: 'American WeatherStar',
     staticDims:
       'min-h-[132px] h-[132px] sm:min-h-[158px] sm:h-[158px] lg:min-h-[184px] lg:h-[184px]',
     marqueeDims:
       'shrink-0 w-[286px] h-[132px] sm:w-[342px] sm:h-[158px] lg:w-[396px] lg:h-[184px]',
   },
-  { src: '/images/partner-owens-corning.webp', alt: 'SPFA Professional Certification Program' },
+  { src: '/images/spfa-pcp-logo.webp', alt: 'SPFA Professional Certification Program' },
   { src: '/images/fm-approved-logo.webp', alt: 'FM Approved' },
   { src: '/images/conklin-logo.webp', alt: 'Conklin' },
-  { src: '/images/225293730_105726081809940_4492757995952246683_n.png', alt: 'Everest Systems' },
-  { src: '/images/Topps-2020-r6.jpg', alt: 'TOPPS Roofing Systems' },
+  { src: '/images/everest-systems-logo.webp', alt: 'Everest Systems' },
+  { src: '/images/topps-roofing-logo.webp', alt: 'TOPPS Roofing Systems' },
   { src: '/images/energy-star-logo.webp', alt: 'Energy Star' },
   { src: '/images/crrc-logo.webp', alt: 'CRRC' },
 ];

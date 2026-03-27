@@ -144,7 +144,7 @@ export default function CommercialRoofRepairsPage() {
         features={data.whyChoose.features}
         trustBadge={data.whyChoose.trustBadge}
         reviewCount={data.whyChoose.reviewCount}
-        image="/images/commercial-roof-repairs-why-choose-us-rotated.webp"
+        image="/images/commercial-roof-repairs-why-choose-us.webp"
         phone={data.companyInfo.companyPhone}
         hideReviewOverlay
         imagePosition="31% 50%"

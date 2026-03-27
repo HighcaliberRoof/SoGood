@@ -344,7 +344,7 @@ export function loadSiteData(): SiteData {
         {
           title: 'Membrane Recovery System',
           subtitle: 'Cost-effective membrane coatings installed over your existing roof structure.',
-          image: '/images/roof-7063.webp',
+          image: '/images/commercial-membrane-recovery-roof.webp',
           buttonText: 'LEARN MORE',
           buttonLink: '/services/membrane-recovery',
         },
@@ -417,7 +417,7 @@ export function loadSiteData(): SiteData {
         'Commercial TPO Roofing',
         'Roof Coating Systems',
       ],
-      image: '/images/commercial-roofing-project-1702.webp',
+      image: '/images/commercial-roofing-services-showcase.webp',
     },
     statsBar: {
       stats: sharedStats,
@@ -430,7 +430,7 @@ export function loadSiteData(): SiteData {
       projects: [
         { location: '', title: 'Membrane Recovery', image: '/images/membrane-recovery-after.webp', link: '/work' },
         { location: '', title: 'Commercial Roofing', image: '/images/commercial-roofing-property.webp', link: '/work' },
-        { location: '', title: 'Commercial Roof Project', image: '/images/commercial-roof-project-10.webp', link: '/work' },
+        { location: '', title: 'Commercial Roof Project', image: '/images/commercial-flat-roof-project.webp', link: '/work' },
       ],
     },
     testimonials: {
