@@ -38,7 +38,8 @@ export default function MembraneRecoveryPage() {
     },
     {
       title: 'Seam Waterproofing',
-      description: 'Waterproof all seams using 5" wide kevlar fabric with 5-way stretch to shift and move under normal expansion and contraction, embedded in an acrylic base coat.',
+      description:
+        'Waterproof all seams so they are properly sealed, but still allow the roof to expand and contract under normal conditions as the roof goes through thermal cycling. Provides the system with superior strength, durability, and flexibility.',
     },
     {
       title: 'Protective Top Coat',

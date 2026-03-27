@@ -66,7 +66,7 @@ export default function CommercialRoofRepairsPage() {
     },
     {
       question: 'Can you repair a flat roof without replacing it?',
-      answer: 'In many cases, yes. Depending on the extent of the damage and the condition of the roof deck, we can often perform targeted repairs or apply a restoration coating system that extends the life of your existing roof by 10-18 years.',
+      answer: 'In many cases, yes. Depending on the extent of the damage and the condition of the roof deck, we can often perform targeted repairs or apply a restoration coating system that extends the life of your existing roof by 10-20 years.',
     },
     {
       question: 'What types of commercial roofing systems do you repair?',

@@ -37,7 +37,7 @@ export default function MetalRoofRestorationPage() {
     },
     {
       title: 'Repairs & Waterproofing',
-      description: 'Waterproof all seams with kevlar fabric, inspect and tighten or replace fasteners, encapsulate fastener heads, and seal all penetrations, joints, vents, and flashings for a watertight system.',
+      description: 'Waterproof all seams, inspect and tighten or replace fasteners, encapsulate fastener heads, and seal all penetrations, joints, vents, and flashings for a watertight system.',
     },
     {
       title: 'Protective Coating',
@@ -59,7 +59,7 @@ export default function MetalRoofRestorationPage() {
     },
     {
       question: 'How long does a metal roof restoration last?',
-      answer: 'Our metal roof restoration systems come with 10-18 year non-prorated warranties on labor and material. With proper maintenance, the restoration can significantly extend beyond the warranty period.',
+      answer: 'Our metal roof restoration systems come with 10-20 year non-prorated warranties on labor and material. With proper maintenance, the restoration can significantly extend beyond the warranty period.',
     },
     {
       question: 'What are the benefits of metal roof restoration vs replacement?',
@@ -83,13 +83,13 @@ export default function MetalRoofRestorationPage() {
     <main>
       <ServicePageHero
         title="Metal Roof Restoration"
-        description={`Replacing a metal roof costs far more than restoring it, and most metal roofs don't need to be replaced. We stop rust, seal leaks, and extend your roof's life by decades, backed by up to 18-year non-prorated warranties.`}
+        description={`Replacing a metal roof costs far more than restoring it, and most metal roofs don't need to be replaced. We stop rust, seal leaks, and extend your roof's life by decades, backed by up to 20-year non-prorated warranties.`}
         mobileDescription={[
-          'Don\'t replace your metal roof. Restore it. We stop rust, seal leaks, and add decades of life at a fraction of replacement cost. Up to 18-year non-prorated warranties included.',
+          'Don\'t replace your metal roof. Restore it. We stop rust, seal leaks, and add decades of life at a fraction of replacement cost. Up to 20-year non-prorated warranties included.',
         ]}
         bullets={[
           'Fraction of the cost of full replacement',
-          'Up to 18-year non-prorated warranty',
+          'Up to 20-year non-prorated warranty',
           'Free inspection, no obligation',
         ]}
         trustBadges={[

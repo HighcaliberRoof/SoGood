@@ -48,7 +48,7 @@ export default function CommercialTPORoofingPage() {
   ];
 
   const testimonial = {
-    text: 'Don\'t replace your roof until you give these guys a call. They have various options to improve your existing roof at a fraction of the cost along with warranties up to 18 years!',
+    text: 'Don\'t replace your roof until you give these guys a call. They have various options to improve your existing roof at a fraction of the cost along with warranties up to 20 years!',
     author: 'Brian Headings',
     location: 'Google Review',
     rating: 5,

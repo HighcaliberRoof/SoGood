@@ -222,7 +222,11 @@ export function loadSiteData(): SiteData {
       {
         label: 'About',
         href: '/about',
-        hasDropdown: false,
+        hasDropdown: true,
+        subItems: [
+          { label: 'About Us', href: '/about' },
+          { label: 'Blog', href: '/blog' },
+        ],
       },
       {
         label: 'Services',
