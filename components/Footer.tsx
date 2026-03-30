@@ -241,7 +241,7 @@ export default function Footer({
           </div>
           <div className="flex flex-col md:flex-row items-center gap-2 md:gap-4 order-2 md:order-1 text-center md:text-left">
             <p>
-              {copyrightText}. Site designed by{' '}
+              {copyrightText} Site designed by{' '}
               <a
                 href="https://jweis.com"
                 target="_blank"
