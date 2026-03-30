@@ -34,6 +34,8 @@ app/                    # Routes, layouts, API routes
   page.tsx              # Homepage
   layout.tsx            # Root layout: metadata, JSON-LD, tracking scripts, Header/Footer
   about/                # About page (+ layout with LocalBusiness schema)
+  blog/                 # Blog index (placeholder — see docs/CONTENT_PAGES.md)
+  faq/                  # FAQ page (placeholder — see docs/CONTENT_PAGES.md)
   contact/              # Contact page + ContactForm
   work/                 # Projects / portfolio
   privacy-policy/
@@ -51,6 +53,8 @@ lib/
   recaptcha.ts
 
 data/seo/               # Per-route SEO: title, description, keywords, OG fields (*.md)
+docs/
+  CONTENT_PAGES.md      # How to extend Blog + FAQ for content developers
 types/site-data.ts      # TypeScript shapes for navigation, footer, etc.
 
 public/
@@ -120,6 +124,7 @@ Configured for **[Vercel](https://vercel.com)** (or any Node host that runs `nex
 | Service page content | `app/services/<slug>/page.tsx` + shared `components/Service*.tsx` |
 | Site-wide metadata / JSON-LD | `app/layout.tsx`, `High_Caliber_Roofs_config.json` |
 | New page SEO | Add `data/seo/<path>.md`, add route + `generatePageMetadata` in layout |
+| Blog / FAQ content | **[docs/CONTENT_PAGES.md](./docs/CONTENT_PAGES.md)** — `app/blog/page.tsx`, `app/faq/page.tsx`, matching `data/seo/*.md` |
 | Form behavior | `ContactForm.tsx`, `QuoteModal.tsx`, `app/api/contact/route.ts` |
 
 ---

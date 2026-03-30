@@ -226,6 +226,7 @@ export function loadSiteData(): SiteData {
         subItems: [
           { label: 'About Us', href: '/about' },
           { label: 'Blog', href: '/blog' },
+          { label: 'FAQ', href: '/faq' },
         ],
       },
       {
@@ -510,6 +511,8 @@ export function loadSiteData(): SiteData {
           title: 'Company',
           links: [
             { label: 'About Us', href: '/about' },
+            { label: 'Blog', href: '/blog' },
+            { label: 'FAQ', href: '/faq' },
             { label: 'Recent Projects', href: '/work' },
           ],
         },
