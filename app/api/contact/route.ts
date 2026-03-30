@@ -1,5 +1,6 @@
 import { NextRequest, NextResponse } from 'next/server';
 import { verifyRecaptcha } from '@/lib/recaptcha';
+import { getGoogleAdsConversionTimes } from '@/lib/google-ads-conversion-time';
 
 function escapeHtml(text: string): string {
   const map: Record<string, string> = {
@@ -36,7 +37,7 @@ export async function POST(request: NextRequest) {
       return NextResponse.json({ error: 'Invalid request format' }, { status: 400 });
     }
 
-    const { name, email, phone, address, message, serviceType, recaptchaToken, googleAds } = body;
+    const { name, email, phone, address, message, recaptchaToken, googleAds } = body;
 
     // Verify reCAPTCHA when both secret key and token are present
     if (process.env.RECAPTCHA_SECRET_KEY && recaptchaToken) {
@@ -61,6 +62,18 @@ export async function POST(request: NextRequest) {
       return NextResponse.json({ error: 'Invalid email format' }, { status: 400 });
     }
 
+    const conversionTimes = getGoogleAdsConversionTimes();
+    const clientGoogleAds =
+      googleAds && typeof googleAds === 'object' && !Array.isArray(googleAds) ? googleAds : {};
+
+    /** Server-set click conversion time required for Google Ads offline imports (OTC). */
+    const googleAdsPayload = {
+      ...clientGoogleAds,
+      conversionDateTime: conversionTimes.conversionDateTime,
+      googleAdsOfflineConversionTime: conversionTimes.googleAdsOfflineConversionTime,
+      googleAdsAccountTimeZone: conversionTimes.googleAdsAccountTimeZone,
+    };
+
     const response = await fetch(process.env.ZAPIER_WEBHOOK_URL, {
       method: 'POST',
       headers: { 'Content-Type': 'application/json' },
@@ -70,7 +83,10 @@ export async function POST(request: NextRequest) {
         phone,
         address: address ? escapeHtml(address) : '',
         message: message ? escapeHtml(message) : '',
-        googleAds: googleAds || {},
+        conversionDateTime: conversionTimes.conversionDateTime,
+        googleAdsOfflineConversionTime: conversionTimes.googleAdsOfflineConversionTime,
+        googleAdsAccountTimeZone: conversionTimes.googleAdsAccountTimeZone,
+        googleAds: googleAdsPayload,
       }),
     });
 
