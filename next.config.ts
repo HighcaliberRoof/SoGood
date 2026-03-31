@@ -58,7 +58,6 @@ const nextConfig: NextConfig = {
     ];
   },
   images: {
-    domains: [siteUrl.hostname],
     remotePatterns: [
       {
         protocol: 'https',
