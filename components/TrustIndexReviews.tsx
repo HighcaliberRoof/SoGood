@@ -20,8 +20,6 @@ export default function TrustIndexReviews() {
 
         // Append script to the container
         containerRef.current.appendChild(script);
-
-        console.log('TrustIndex script loaded in container');
       }
     };
 
