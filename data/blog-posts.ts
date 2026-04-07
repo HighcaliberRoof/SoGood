@@ -14,6 +14,7 @@ export interface BlogPost {
   heroImage: string;
   seoTitle: string;
   seoDescription: string;
+  faqAnchor: string;
   intro: string[];
   sections: BlogSection[];
   closing: string[];
@@ -33,6 +34,7 @@ export const blogPosts: BlogPost[] = [
     seoTitle: 'What Are Advanced Coatings? | High Caliber Roofs',
     seoDescription:
       'Learn how advanced commercial roof coatings improve durability, weather resistance, energy efficiency, and long-term roof performance.',
+    faqAnchor: 'advanced-coatings-faq',
     intro: [
       'What are advanced coatings? Advanced coatings are engineered protective layers applied to a surface to improve durability, weather resistance, and long term performance. In commercial roofing, these coatings are applied as liquid systems that cure into a seamless membrane designed to protect the roof from water intrusion, UV exposure, and environmental wear.',
       'Unlike traditional roofing materials that rely on seams or overlapping sections, advanced coatings create a continuous protective barrier across the roof surface. This seamless design helps reduce common leak points and strengthens the existing roofing system.',
@@ -77,6 +79,7 @@ export const blogPosts: BlogPost[] = [
     seoTitle: 'What Are High Performance Coatings? | High Caliber Roofs',
     seoDescription:
       'What are high performance coatings? High performance coatings are specialized protective systems designed to improve durability, weather resistance, and long term protection for commercial roofing surfaces.',
+    faqAnchor: 'high-performance-coatings-faq',
     intro: [
       'What are high performance coatings? High performance coatings are specialized protective systems designed to improve durability, weather resistance, and long term protection for commercial roofing surfaces. These coatings are applied as liquid systems that cure into a seamless membrane, creating a protective barrier that shields the roof from water intrusion, UV exposure, and environmental wear.',
       'Commercial roofs are often exposed to constant sunlight, heavy rain, temperature fluctuations, and daily environmental stress. Over time, these conditions can weaken roofing materials and create vulnerabilities that lead to leaks or deterioration. High performance coatings are designed to strengthen and protect the existing roof surface while improving its ability to withstand harsh conditions.',
