@@ -2,12 +2,15 @@
 
 import { motion } from 'framer-motion';
 import { useInView } from 'framer-motion';
+import Link from 'next/link';
 import { useEffect, useRef, useState } from 'react';
 
 interface FAQItem {
   id?: string;
   question: string;
   answer: string;
+  linkHref?: string;
+  linkLabel?: string;
 }
 
 interface ServiceFAQProps {
@@ -105,6 +108,15 @@ export default function ServiceFAQ({
                   <p className="text-sm sm:text-base text-gray-600 leading-relaxed pt-4">
                     {faq.answer}
                   </p>
+                  {faq.linkHref && faq.linkLabel && (
+                    <Link
+                      href={faq.linkHref}
+                      className="inline-flex items-center gap-2 mt-4 text-sm font-bold uppercase tracking-[0.08em] text-[#46EA00] hover:text-[#3BC700] transition-colors"
+                    >
+                      {faq.linkLabel}
+                      <span aria-hidden>→</span>
+                    </Link>
+                  )}
                 </div>
               )}
               </div>
