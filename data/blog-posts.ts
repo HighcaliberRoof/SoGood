@@ -34,7 +34,7 @@ export const blogPosts: BlogPost[] = [
     seoDescription:
       'Learn how advanced commercial roof coatings improve durability, weather resistance, energy efficiency, and long-term roof performance.',
     intro: [
-      'Advanced coatings are engineered protective layers applied to a surface to improve durability, weather resistance, and long term performance. In commercial roofing, these coatings are applied as liquid systems that cure into a seamless membrane designed to protect the roof from water intrusion, UV exposure, and environmental wear.',
+      'What are Advanced Coatings Advanced coatings are engineered protective layers applied to a surface to improve durability, weather resistance, and long term performance. In commercial roofing, these coatings are applied as liquid systems that cure into a seamless membrane designed to protect the roof from water intrusion, UV exposure, and environmental wear.',
       'Unlike traditional roofing materials that rely on seams or overlapping sections, advanced coatings create a continuous protective barrier across the roof surface. This seamless design helps reduce common leak points and strengthens the existing roofing system.',
       'Commercial roof coatings are most often used on flat or low slope roofs commonly found on office buildings, warehouses, retail centers, and industrial facilities. These structures often support HVAC equipment and other mechanical systems, which means the roofing system must be durable and well sealed to prevent water intrusion.',
     ],
