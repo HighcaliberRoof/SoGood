@@ -9,6 +9,7 @@ export const metadata = generatePageMetadata('faq');
 
 const faqs = [
   {
+    id: 'advanced-coatings-faq',
     question: 'What are advanced coatings?',
     answer:
       'Advanced coatings are engineered protective layers applied to surfaces to improve performance, durability, and resistance to environmental damage. In commercial roofing, advanced roof coatings create a seamless barrier that protects against water intrusion, UV rays, corrosion, and weathering while extending the life of the existing roof. These coatings can also improve energy efficiency by reflecting heat and reducing thermal stress on the building.',
@@ -49,7 +50,7 @@ export default function FAQPage() {
               href="/blog/what-are-advanced-coatings"
               className="inline-flex items-center gap-2 bg-[#46EA00] hover:bg-[#3BC700] text-white px-6 py-3 rounded-[12px] font-bold text-sm uppercase transition-colors shadow-md hover:shadow-lg"
             >
-              Read the blog
+              Read the full blog
               <span aria-hidden>→</span>
             </Link>
           </div>

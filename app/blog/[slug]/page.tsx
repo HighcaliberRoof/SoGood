@@ -120,7 +120,7 @@ export default async function BlogPostPage({ params }: BlogPostPageProps) {
               </div>
               <div className="flex flex-col sm:items-end gap-3">
                 <Link
-                  href="/faq"
+                  href="/faq#advanced-coatings-faq"
                   className="inline-flex items-center justify-center bg-[#46EA00] hover:bg-[#3BC700] text-white px-6 py-3 rounded-[12px] font-bold text-sm uppercase transition-colors shadow-md hover:shadow-lg"
                 >
                   Read the FAQ

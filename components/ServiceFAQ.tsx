@@ -2,9 +2,10 @@
 
 import { motion } from 'framer-motion';
 import { useInView } from 'framer-motion';
-import { useRef, useState } from 'react';
+import { useEffect, useRef, useState } from 'react';
 
 interface FAQItem {
+  id?: string;
   question: string;
   answer: string;
 }
@@ -23,6 +24,20 @@ export default function ServiceFAQ({
   const ref = useRef(null);
   const isInView = useInView(ref, { once: true, margin: '-100px' });
   const [openIndex, setOpenIndex] = useState<number | null>(null);
+
+  useEffect(() => {
+    const hash = window.location.hash.replace('#', '');
+
+    if (!hash) {
+      return;
+    }
+
+    const faqIndex = faqs.findIndex((faq) => faq.id === hash);
+
+    if (faqIndex !== -1) {
+      setOpenIndex(faqIndex);
+    }
+  }, [faqs]);
 
   const toggleFAQ = (index: number) => {
     setOpenIndex(openIndex === index ? null : index);
@@ -53,14 +68,18 @@ export default function ServiceFAQ({
         >
           {faqs.map((faq, index) => (
             <motion.div
-              key={index}
+              key={faq.id ?? index}
+              id={faq.id}
               initial={{ opacity: 0, y: 10 }}
               animate={isInView ? { opacity: 1, y: 0 } : { opacity: 0, y: 10 }}
               transition={{ duration: 0.4, delay: 0.3 + index * 0.05, ease: 'easeOut' }}
+              className="scroll-mt-28"
+            >
+              <div
               className={`bg-white rounded-xl border border-gray-200 shadow-[0_4px_20px_rgba(0,0,0,0.08)] overflow-hidden transition-all duration-300 ${
                 openIndex === index ? 'shadow-[0_8px_30px_rgba(0,0,0,0.12)]' : 'hover:shadow-[0_8px_30px_rgba(0,0,0,0.12)] hover:-translate-y-0.5'
               }`}
-            >
+              >
               <button
                 onClick={() => toggleFAQ(index)}
                 className="w-full flex items-center justify-between p-4 sm:p-6 text-left bg-white hover:bg-gray-50/50 transition-colors"
@@ -88,6 +107,7 @@ export default function ServiceFAQ({
                   </p>
                 </div>
               )}
+              </div>
             </motion.div>
           ))}
         </motion.div>
