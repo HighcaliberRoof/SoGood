@@ -3,8 +3,17 @@ import { generatePageMetadata } from '@/lib/load-seo';
 import Hero from '@/components/Hero';
 import FinalCTA from '@/components/FinalCTA';
 import Link from 'next/link';
+import ServiceFAQ from '@/components/ServiceFAQ';
 
 export const metadata = generatePageMetadata('faq');
+
+const faqs = [
+  {
+    question: 'What are advanced coatings?',
+    answer:
+      'Advanced coatings are engineered protective layers applied to surfaces to improve performance, durability, and resistance to environmental damage. In commercial roofing, advanced roof coatings create a seamless barrier that protects against water intrusion, UV rays, corrosion, and weathering while extending the life of the existing roof. These coatings can also improve energy efficiency by reflecting heat and reducing thermal stress on the building.',
+  },
+];
 
 export default function FAQPage() {
   const data = loadSiteData();
@@ -21,34 +30,27 @@ export default function FAQPage() {
         height="small"
       />
 
-      <section className="py-12 sm:py-16 lg:py-20 bg-white">
-        <div className="max-w-7xl mx-auto px-4">
-          <div className="max-w-xl mx-auto rounded-[12px] border-2 border-dashed border-gray-200 bg-gray-50/80 px-8 py-12 text-center">
-            <div className="w-14 h-14 mx-auto mb-5 rounded-full bg-[#46EA00]/15 flex items-center justify-center">
-              <svg
-                className="w-7 h-7 text-[#46EA00]"
-                fill="none"
-                stroke="currentColor"
-                strokeWidth="2"
-                viewBox="0 0 24 24"
-                aria-hidden
-              >
-                <path
-                  strokeLinecap="round"
-                  strokeLinejoin="round"
-                  d="M8.228 9c.549-1.165 2.03-2 3.772-2 2.21 0 4 1.343 4 3 0 1.4-1.278 2.575-3.006 2.907-.542.104-.994.54-.994 1.093m0 3h.01M21 12a9 9 0 11-18 0 9 9 0 0118 0z"
-                />
-              </svg>
-            </div>
-            <h2 className="text-xl sm:text-2xl font-bold text-gray-900 mb-3">FAQ deployment test three</h2>
-            <p className="text-gray-600 text-sm sm:text-base mb-8 leading-relaxed">
-              We&apos;re organizing answers to the questions property owners ask most often. Need something now? Reach out and we&apos;ll help directly.
+      <ServiceFAQ
+        title="Commercial Roofing FAQ"
+        description="Clear answers to common commercial roofing questions so building owners can understand restoration options before committing to major work."
+        faqs={faqs}
+      />
+
+      <section className="pb-12 sm:pb-16 lg:pb-20 bg-white">
+        <div className="max-w-4xl mx-auto px-4">
+          <div className="rounded-[20px] border border-gray-200 bg-gray-50 p-6 sm:p-8">
+            <p className="text-sm font-bold uppercase tracking-[0.2em] text-[#46EA00] mb-3">Related Reading</p>
+            <h2 className="text-2xl sm:text-3xl font-bold text-gray-900 mb-3">Read the full blog article</h2>
+            <p className="text-gray-600 text-base sm:text-lg leading-relaxed mb-6">
+              Want the longer explanation? We broke down what advanced roof coatings are, how they work, and why
+              they can be a strong alternative to full replacement.
             </p>
             <Link
-              href="/contact"
-              className="inline-block bg-[#46EA00] hover:bg-[#3BC700] text-white px-8 py-3.5 rounded-[12px] font-bold text-sm uppercase transition-colors shadow-md hover:shadow-lg"
+              href="/blog/what-are-advanced-coatings"
+              className="inline-flex items-center gap-2 bg-[#46EA00] hover:bg-[#3BC700] text-white px-6 py-3 rounded-[12px] font-bold text-sm uppercase transition-colors shadow-md hover:shadow-lg"
             >
-              Get a free estimate
+              Read the blog
+              <span aria-hidden>→</span>
             </Link>
           </div>
         </div>

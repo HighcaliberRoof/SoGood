@@ -3,6 +3,7 @@ import { generatePageMetadata } from '@/lib/load-seo';
 import Hero from '@/components/Hero';
 import FinalCTA from '@/components/FinalCTA';
 import Link from 'next/link';
+import { blogPosts } from '@/data/blog-posts';
 
 export const metadata = generatePageMetadata('blog');
 
@@ -23,22 +24,61 @@ export default function BlogPage() {
 
       <section className="py-12 sm:py-16 lg:py-20 bg-white">
         <div className="max-w-7xl mx-auto px-4">
-          <div className="max-w-xl mx-auto rounded-[12px] border-2 border-dashed border-gray-200 bg-gray-50/80 px-8 py-12 text-center">
-            <div className="w-14 h-14 mx-auto mb-5 rounded-full bg-[#46EA00]/15 flex items-center justify-center">
-              <svg className="w-7 h-7 text-[#46EA00]" fill="none" stroke="currentColor" strokeWidth="2" viewBox="0 0 24 24" aria-hidden>
-                <path strokeLinecap="round" strokeLinejoin="round" d="M19 20H5a2 2 0 01-2-2V6a2 2 0 012-2h10a2 2 0 012 2v1m2 13a2 2 0 01-2-2V7m2 13a2 2 0 002-2V9a2 2 0 00-2-2h-2m-4-3H9M7 16h6M7 8h6v4H7V8z" />
-              </svg>
-            </div>
-            <h2 className="text-xl sm:text-2xl font-bold text-gray-900 mb-3">New posts coming soon</h2>
-            <p className="text-gray-600 text-sm sm:text-base mb-8 leading-relaxed">
-              Need help with your roof today? Request a consultation and we&apos;ll walk you through your options.
+          <div className="max-w-3xl mb-10 sm:mb-12">
+            <p className="text-sm font-bold uppercase tracking-[0.2em] text-[#46EA00] mb-3">
+              Latest Article
             </p>
-            <Link
-              href="/contact"
-              className="inline-block bg-[#46EA00] hover:bg-[#3BC700] text-white px-8 py-3.5 rounded-[12px] font-bold text-sm uppercase transition-colors shadow-md hover:shadow-lg"
-            >
-              Get a free estimate
-            </Link>
+            <h2 className="text-3xl sm:text-4xl font-bold text-gray-900 mb-4">
+              Practical guidance for owners and facility teams
+            </h2>
+            <p className="text-gray-600 text-base sm:text-lg leading-relaxed">
+              Browse our roofing articles for plain-language explanations of systems, restoration options, and
+              maintenance decisions that affect commercial buildings.
+            </p>
+          </div>
+
+          <div className="grid gap-8">
+            {blogPosts.map((post) => (
+              <article
+                key={post.slug}
+                className="rounded-[20px] border border-gray-200 bg-white shadow-[0_12px_40px_rgba(0,0,0,0.08)] overflow-hidden"
+              >
+                <div className="grid lg:grid-cols-[1.2fr_0.8fr]">
+                  <div className="p-6 sm:p-8 lg:p-10">
+                    <div className="flex flex-wrap items-center gap-3 text-xs sm:text-sm font-semibold text-gray-500 uppercase tracking-[0.15em] mb-4">
+                      <span>{post.location}</span>
+                      <span className="text-[#46EA00]">•</span>
+                      <span>{post.readTime}</span>
+                    </div>
+                    <h3 className="text-2xl sm:text-3xl font-bold text-gray-900 mb-4">{post.title}</h3>
+                    <p className="text-gray-600 text-base sm:text-lg leading-relaxed mb-6">{post.excerpt}</p>
+                    <Link
+                      href={`/blog/${post.slug}`}
+                      className="inline-flex items-center gap-2 bg-[#46EA00] hover:bg-[#3BC700] text-white px-6 py-3 rounded-[12px] font-bold text-sm uppercase transition-colors shadow-md hover:shadow-lg"
+                    >
+                      Read article
+                      <span aria-hidden>→</span>
+                    </Link>
+                  </div>
+                  <div className="bg-gradient-to-br from-[#1A1A1A] to-[#2A2A2A] p-6 sm:p-8 lg:p-10 text-white flex flex-col justify-between">
+                    <div>
+                      <p className="text-xs sm:text-sm font-semibold uppercase tracking-[0.2em] text-[#46EA00] mb-3">
+                        In This Article
+                      </p>
+                      <ul className="space-y-3 text-sm sm:text-base text-gray-200">
+                        {post.sections.map((section) => (
+                          <li key={section.heading}>{section.heading}</li>
+                        ))}
+                      </ul>
+                    </div>
+                    <p className="mt-8 text-sm text-gray-300 leading-relaxed">
+                      Looking for help now? Reach out for a roof evaluation and we&apos;ll walk you through your
+                      options.
+                    </p>
+                  </div>
+                </div>
+              </article>
+            ))}
           </div>
         </div>
       </section>
