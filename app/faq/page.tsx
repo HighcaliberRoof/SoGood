@@ -40,7 +40,7 @@ export default function FAQPage() {
                 />
               </svg>
             </div>
-            <h2 className="text-xl sm:text-2xl font-bold text-gray-900 mb-3">FAQ deployment test two</h2>
+            <h2 className="text-xl sm:text-2xl font-bold text-gray-900 mb-3">FAQ content coming soon</h2>
             <p className="text-gray-600 text-sm sm:text-base mb-8 leading-relaxed">
               We&apos;re organizing answers to the questions property owners ask most often. Need something now? Reach out and we&apos;ll help directly.
             </p>
