@@ -19,9 +19,26 @@ const faqs = [
 
 export default function FAQPage() {
   const data = loadSiteData();
+  const faqSchema = {
+    '@context': 'https://schema.org',
+    '@type': 'FAQPage',
+    mainEntity: faqs.map((faq) => ({
+      '@type': 'Question',
+      name: faq.question,
+      acceptedAnswer: {
+        '@type': 'Answer',
+        text: faq.answer,
+      },
+    })),
+  };
 
   return (
     <main>
+      <script
+        type="application/ld+json"
+        dangerouslySetInnerHTML={{ __html: JSON.stringify(faqSchema) }}
+      />
+
       <Hero
         title="Frequently Asked Questions"
         subtitle="Straight answers on commercial roofing—inspections, systems we install, timelines, and how we work with property managers across the Southeast."
