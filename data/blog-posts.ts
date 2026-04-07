@@ -64,7 +64,6 @@ export const blogPosts: BlogPost[] = [
     closing: [
       'If your commercial roof is beginning to show signs of aging, High Caliber Roofs can evaluate the condition of your roof and help determine whether a professional coating system is the right solution for your building in Woodruff, South Carolina.',
     ],
-    videoLabel: 'Watch our video',
   },
   {
     slug: 'what-are-high-performance-coatings',
