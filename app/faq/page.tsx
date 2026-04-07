@@ -15,6 +15,14 @@ const faqs = [
     linkHref: '/blog/what-are-advanced-coatings',
     linkLabel: 'Read the full blog',
   },
+  {
+    id: 'high-performance-coatings-faq',
+    question: 'What are high performance coatings?',
+    answer:
+      'High performance coatings are specialized protective coatings engineered to provide superior durability, weather resistance, and long-term protection compared to standard paints or sealants. In commercial roofing, these coatings are designed to withstand harsh conditions such as UV exposure, standing water, temperature swings, and heavy wear while protecting the underlying roof system. They are commonly used on commercial buildings to extend roof lifespan, improve energy efficiency, and prevent leaks without a full replacement.',
+    linkHref: '/blog/what-are-high-performance-coatings',
+    linkLabel: 'Check out our Blog',
+  },
 ];
 
 export default function FAQPage() {

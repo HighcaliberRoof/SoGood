@@ -66,6 +66,56 @@ export const blogPosts: BlogPost[] = [
     ],
     videoLabel: 'Watch our video',
   },
+  {
+    slug: 'what-are-high-performance-coatings',
+    title: 'What Are High Performance Coatings?',
+    excerpt:
+      'What are high performance coatings? High performance coatings are specialized protective systems designed to improve durability, weather resistance, and long term protection for commercial roofing surfaces.',
+    publishDate: '2026-04-08',
+    readTime: '4 min read',
+    location: 'Woodruff, South Carolina',
+    heroImage: '/images/commercial-tpo-roof-blog-hero.webp',
+    seoTitle: 'What Are High Performance Coatings? | High Caliber Roofs',
+    seoDescription:
+      'What are high performance coatings? High performance coatings are specialized protective systems designed to improve durability, weather resistance, and long term protection for commercial roofing surfaces.',
+    intro: [
+      'What are high performance coatings? High performance coatings are specialized protective systems designed to improve durability, weather resistance, and long term protection for commercial roofing surfaces. These coatings are applied as liquid systems that cure into a seamless membrane, creating a protective barrier that shields the roof from water intrusion, UV exposure, and environmental wear.',
+      'Commercial roofs are often exposed to constant sunlight, heavy rain, temperature fluctuations, and daily environmental stress. Over time, these conditions can weaken roofing materials and create vulnerabilities that lead to leaks or deterioration. High performance coatings are designed to strengthen and protect the existing roof surface while improving its ability to withstand harsh conditions.',
+      'Unlike traditional roofing materials that rely on seams or overlapping layers, coating systems form a continuous waterproof surface across the entire roof. This seamless design helps eliminate common leak points and improves overall roof performance.',
+    ],
+    sections: [
+      {
+        heading:
+          'These coatings are commonly applied to flat and low slope commercial roofs found on warehouses, office buildings, retail centers, and industrial facilities.',
+        paragraphs: [
+          'These coatings are commonly applied to flat and low slope commercial roofs found on warehouses, office buildings, retail centers, and industrial facilities. Because many of these buildings support HVAC equipment and mechanical systems on the roof, protective coatings help maintain the durability of the roofing surface.',
+        ],
+      },
+      {
+        heading: 'High performance coatings can also contribute to improved energy efficiency.',
+        paragraphs: [
+          'High performance coatings can also contribute to improved energy efficiency. Many systems are formulated to reflect sunlight away from the roof surface, helping reduce heat absorption and lowering rooftop temperatures during warmer months.',
+        ],
+      },
+      {
+        heading:
+          'Another advantage of these coating systems is that they allow property owners to restore aging roofing systems instead of replacing them entirely.',
+        paragraphs: [
+          'Another advantage of these coating systems is that they allow property owners to restore aging roofing systems instead of replacing them entirely. When the underlying roof structure is still in good condition, applying a coating can extend the lifespan of the roof and reinforce its waterproof protection.',
+        ],
+      },
+      {
+        heading: 'Proper preparation and installation are essential for coating systems to perform correctly.',
+        paragraphs: [
+          'Proper preparation and installation are essential for coating systems to perform correctly. The roof must be thoroughly cleaned, inspected, and repaired before the coating is applied to ensure proper adhesion and long term performance.',
+          'Understanding how high performance coatings work helps commercial property owners explore practical ways to protect their buildings while extending the life of existing roofing systems.',
+        ],
+      },
+    ],
+    closing: [
+      'If your commercial roof is beginning to show signs of aging, High Caliber Roofs can inspect the system and help determine whether a professional roof coating is the right solution for your building in Woodruff South Carolina.',
+    ],
+  },
 ];
 
 export function getBlogPost(slug: string) {
