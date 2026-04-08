@@ -83,7 +83,6 @@ export default async function BlogPostPage({ params }: BlogPostPageProps) {
 
             {post.sections.map((section) => (
               <section key={section.heading} className="mt-10">
-                <h2 className="text-2xl sm:text-3xl font-bold text-gray-900 mb-4">{section.heading}</h2>
                 {section.paragraphs.map((paragraph) => (
                   <p key={paragraph} className="text-base sm:text-lg leading-relaxed text-gray-700 mb-5">
                     {paragraph}
@@ -100,7 +99,6 @@ export default async function BlogPostPage({ params }: BlogPostPageProps) {
             ))}
 
             <section className="mt-10">
-              <h2 className="text-2xl sm:text-3xl font-bold text-gray-900 mb-4">Final Thoughts</h2>
               {post.closing.map((paragraph) => (
                 <Link
                   key={paragraph}
