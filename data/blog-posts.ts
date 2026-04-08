@@ -42,23 +42,28 @@ export const blogPosts: BlogPost[] = [
     ],
     sections: [
       {
-        heading: 'Types Of Advanced Roof Coatings',
+        heading: 'Several types of advanced coatings are used in commercial roofing systems.',
         paragraphs: [
-          'Several types of advanced coatings are used in commercial roofing systems. Silicone coatings are known for their strong resistance to moisture and UV exposure. Acrylic coatings are valued for their reflective properties that help reduce heat absorption. Polyurethane coatings are highly durable and are often used in areas where roofs experience regular foot traffic for maintenance.',
+          'Silicone coatings are known for their strong resistance to moisture and UV exposure. Acrylic coatings are valued for their reflective properties that help reduce heat absorption. Polyurethane coatings are highly durable and are often used in areas where roofs experience regular foot traffic for maintenance.',
         ],
       },
       {
-        heading: 'Why Property Owners Use Them',
+        heading: 'One of the main advantages of advanced roof coatings is that they allow property owners to restore an aging roof rather than replace it entirely.',
         paragraphs: [
-          'One of the main advantages of advanced roof coatings is that they allow property owners to restore an aging roof rather than replace it entirely. When the underlying roof structure is still in good condition, applying a coating system can reinforce the surface and extend the life of the roof.',
-          'Advanced coatings also improve energy efficiency. Many systems are designed to reflect sunlight away from the building, which can help reduce rooftop temperatures and decrease the strain on cooling systems during warmer months.',
+          'When the underlying roof structure is still in good condition, applying a coating system can reinforce the surface and extend the life of the roof.',
+        ],
+      },
+      {
+        heading: 'Advanced coatings also improve energy efficiency.',
+        paragraphs: [
+          'Many systems are designed to reflect sunlight away from the building, which can help reduce rooftop temperatures and decrease the strain on cooling systems during warmer months.',
           'Because commercial roofing systems cover large surface areas, even small issues can lead to significant damage if they are not addressed early. Applying a protective coating helps strengthen vulnerable areas and improve the overall performance of the roof.',
         ],
       },
       {
-        heading: 'Installation Still Matters',
+        heading: 'Professional preparation and installation are essential for roof coatings to perform properly.',
         paragraphs: [
-          'Professional preparation and installation are essential for roof coatings to perform properly. The roof must be thoroughly cleaned, inspected, and repaired before the coating is applied to ensure proper adhesion and long term protection.',
+          'The roof must be thoroughly cleaned, inspected, and repaired before the coating is applied to ensure proper adhesion and long term protection.',
           'Understanding how advanced coatings work helps property owners explore alternatives to full roof replacement while still protecting their buildings from weather and environmental damage.',
         ],
       },
@@ -87,29 +92,27 @@ export const blogPosts: BlogPost[] = [
     ],
     sections: [
       {
-        heading:
-          'These coatings are commonly applied to flat and low slope commercial roofs found on warehouses, office buildings, retail centers, and industrial facilities.',
+        heading: 'These coatings are commonly applied to flat and low slope commercial roofs found on warehouses, office buildings, retail centers, and industrial facilities.',
         paragraphs: [
-          'These coatings are commonly applied to flat and low slope commercial roofs found on warehouses, office buildings, retail centers, and industrial facilities. Because many of these buildings support HVAC equipment and mechanical systems on the roof, protective coatings help maintain the durability of the roofing surface.',
+          'Because many of these buildings support HVAC equipment and mechanical systems on the roof, protective coatings help maintain the durability of the roofing surface.',
         ],
       },
       {
         heading: 'High performance coatings can also contribute to improved energy efficiency.',
         paragraphs: [
-          'High performance coatings can also contribute to improved energy efficiency. Many systems are formulated to reflect sunlight away from the roof surface, helping reduce heat absorption and lowering rooftop temperatures during warmer months.',
+          'Many systems are formulated to reflect sunlight away from the roof surface, helping reduce heat absorption and lowering rooftop temperatures during warmer months.',
         ],
       },
       {
-        heading:
-          'Another advantage of these coating systems is that they allow property owners to restore aging roofing systems instead of replacing them entirely.',
+        heading: 'Another advantage of these coating systems is that they allow property owners to restore aging roofing systems instead of replacing them entirely.',
         paragraphs: [
-          'Another advantage of these coating systems is that they allow property owners to restore aging roofing systems instead of replacing them entirely. When the underlying roof structure is still in good condition, applying a coating can extend the lifespan of the roof and reinforce its waterproof protection.',
+          'When the underlying roof structure is still in good condition, applying a coating can extend the lifespan of the roof and reinforce its waterproof protection.',
         ],
       },
       {
         heading: 'Proper preparation and installation are essential for coating systems to perform correctly.',
         paragraphs: [
-          'Proper preparation and installation are essential for coating systems to perform correctly. The roof must be thoroughly cleaned, inspected, and repaired before the coating is applied to ensure proper adhesion and long term performance.',
+          'The roof must be thoroughly cleaned, inspected, and repaired before the coating is applied to ensure proper adhesion and long term performance.',
           'Understanding how high performance coatings work helps commercial property owners explore practical ways to protect their buildings while extending the life of existing roofing systems.',
         ],
       },
@@ -140,19 +143,19 @@ export const blogPosts: BlogPost[] = [
       {
         heading: 'Flat and low slope roofs can also experience drainage challenges.',
         paragraphs: [
-          'Flat and low slope roofs can also experience drainage challenges. Unlike steep residential roofs where water naturally runs off the surface, flat roofs rely on drains, scuppers, or tapered insulation systems to move water away from the building. If drainage systems fail or become clogged, water may collect on the roof and increase the likelihood of leaks.',
+          'Unlike steep residential roofs where water naturally runs off the surface, flat roofs rely on drains, scuppers, or tapered insulation systems to move water away from the building. If drainage systems fail or become clogged, water may collect on the roof and increase the likelihood of leaks.',
         ],
       },
       {
         heading: 'Rolled roofing can also be more vulnerable to punctures and surface damage.',
         paragraphs: [
-          'Rolled roofing can also be more vulnerable to punctures and surface damage. Commercial roofs often support HVAC equipment and require regular maintenance access, which means technicians may walk across the roof surface. This foot traffic, along with severe weather or falling debris, can damage roofing materials and create potential leak points.',
+          'Commercial roofs often support HVAC equipment and require regular maintenance access, which means technicians may walk across the roof surface. This foot traffic, along with severe weather or falling debris, can damage roofing materials and create potential leak points.',
         ],
       },
       {
         heading: 'Because of these factors, insurance providers sometimes apply additional requirements to buildings that use rolled roofing systems.',
         paragraphs: [
-          'Because of these factors, insurance providers sometimes apply additional requirements to buildings that use rolled roofing systems. These requirements may include more frequent inspections, documentation of the roof’s condition, higher insurance premiums, or recommendations to upgrade to more durable roofing materials.',
+          'These requirements may include more frequent inspections, documentation of the roof’s condition, higher insurance premiums, or recommendations to upgrade to more durable roofing materials.',
           'Professional roof inspections help property owners understand whether their roofing system meets insurance expectations. During an inspection, roofing professionals evaluate the condition of the material, drainage performance, flashing details, and any signs of deterioration or water intrusion.',
           'Understanding why insurers evaluate roofing systems helps property owners make informed decisions about maintenance and potential upgrades. A well maintained roof reduces the risk of damage and helps ensure the building remains protected during severe weather.',
         ],
