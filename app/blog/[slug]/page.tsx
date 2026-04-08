@@ -102,9 +102,13 @@ export default async function BlogPostPage({ params }: BlogPostPageProps) {
             <section className="mt-10">
               <h2 className="text-2xl sm:text-3xl font-bold text-gray-900 mb-4">Final Thoughts</h2>
               {post.closing.map((paragraph) => (
-                <p key={paragraph} className="text-base sm:text-lg leading-relaxed text-gray-700 mb-5">
+                <Link
+                  key={paragraph}
+                  href="/contact"
+                  className="block text-base sm:text-lg leading-relaxed text-gray-700 mb-5 hover:text-[#46EA00] transition-colors"
+                >
                   {paragraph}
-                </p>
+                </Link>
               ))}
             </section>
           </div>
@@ -121,15 +125,9 @@ export default async function BlogPostPage({ params }: BlogPostPageProps) {
               <div className="flex flex-col sm:items-end gap-3">
                 <Link
                   href={`/faq#${post.faqAnchor}`}
-                  className="inline-flex items-center justify-center bg-[#46EA00] hover:bg-[#3BC700] text-white px-6 py-3 rounded-[12px] font-bold text-sm uppercase transition-colors shadow-md hover:shadow-lg"
+                  className="inline-flex items-center justify-center text-sm font-bold uppercase tracking-[0.08em] text-[#46EA00] hover:text-[#3BC700] transition-colors"
                 >
                   Read the FAQ
-                </Link>
-                <Link
-                  href="/contact"
-                  className="inline-flex items-center justify-center bg-[#1A1A1A] hover:bg-[#2A2A2A] text-white px-6 py-3 rounded-[12px] font-bold text-sm uppercase transition-colors shadow-md hover:shadow-lg"
-                >
-                  Contact Us
                 </Link>
                 {post.videoLabel && (
                   <span className="text-sm text-gray-500">{post.videoLabel} coming soon</span>
