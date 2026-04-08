@@ -31,6 +31,14 @@ const faqs = [
     linkHref: '/blog/why-do-insurance-providers-have-specific-requirements-for-rolled-roofing',
     linkLabel: 'Check out our Blog',
   },
+  {
+    id: 'flat-roof-lifespan-faq',
+    question: 'What is the lifespan of a flat roof?',
+    answer:
+      'The lifespan of a flat roof typically ranges from 20 to 30 years when it is properly installed and well maintained. The exact lifespan depends on the roofing material, drainage performance, climate conditions, and how often the roof is inspected and maintained. Many commercial flat roofs can last even longer when protective roof coatings are applied to prevent UV damage, leaks, and standing water issues.',
+    linkHref: '/blog/what-is-the-lifespan-of-a-flat-roof',
+    linkLabel: 'Check out our Blog',
+  },
 ];
 
 export default function FAQPage() {

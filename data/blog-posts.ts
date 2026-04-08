@@ -165,6 +165,60 @@ export const blogPosts: BlogPost[] = [
       'If you want to better understand the condition of your roofing system, High Caliber Roofs can inspect your roof and help you determine the best steps to maintain protection for your building in Woodruff South Carolina.',
     ],
   },
+  {
+    slug: 'what-is-the-lifespan-of-a-flat-roof',
+    title: 'What Is The Lifespan Of A Flat Roof?',
+    excerpt:
+      'What is the lifespan of a flat roof? In most cases, commercial flat roofs last between 20 and 30 years when they are properly installed and regularly maintained.',
+    publishDate: '2026-04-08',
+    readTime: '4 min read',
+    location: 'Woodruff, South Carolina',
+    heroImage: '/images/commercial-tpo-roof-blog-hero.webp',
+    seoTitle: 'What Is The Lifespan Of A Flat Roof? | High Caliber Roofs',
+    seoDescription:
+      'What is the lifespan of a flat roof? In most cases, commercial flat roofs last between 20 and 30 years when they are properly installed and regularly maintained.',
+    faqAnchor: 'flat-roof-lifespan-faq',
+    intro: [
+      'What is the lifespan of a flat roof? In most cases, commercial flat roofs last between 20 and 30 years when they are properly installed and regularly maintained. However, the exact lifespan can vary depending on the roofing material used, drainage performance, local weather conditions, and how consistently the roof is inspected.',
+      'Flat roofs are commonly used on commercial buildings such as warehouses, office buildings, retail centers, and industrial facilities. These roofing systems are designed to cover large structures and provide space for mechanical equipment such as HVAC systems and ventilation units.',
+    ],
+    sections: [
+      {
+        heading: 'Several types of materials are commonly used for commercial flat roofs.',
+        paragraphs: [
+          'TPO roofing membranes typically last about 20 to 30 years and are known for their strong waterproofing and UV resistance. EPDM rubber roofing often performs for 25 to 30 years and provides flexibility in a variety of weather conditions. Modified bitumen roofing systems generally last around 20 to 25 years and are designed to create durable waterproof layers across flat roof surfaces. Built up roofing systems can also last 20 to 30 years when properly maintained.',
+        ],
+      },
+      {
+        heading: 'Drainage plays an important role in the longevity of flat roofs.',
+        paragraphs: [
+          'Because these roofs have minimal slope, they rely on systems such as internal drains, scuppers, gutters, and tapered insulation to move water away from the roof surface. When drainage systems become clogged or damaged, standing water can accelerate roof deterioration and increase the risk of leaks.',
+        ],
+      },
+      {
+        heading: 'Climate conditions also influence how long a flat roof lasts.',
+        paragraphs: [
+          'Exposure to strong sunlight, heavy rainfall, humidity, and seasonal storms can gradually weaken roofing materials over time. Regular inspections help identify early signs of wear before more serious damage occurs.',
+        ],
+      },
+      {
+        heading: 'Maintenance is another key factor that affects flat roof lifespan.',
+        paragraphs: [
+          'Routine inspections allow roofing professionals to check for membrane damage, flashing issues, drainage problems, or early signs of leaks. Addressing these problems early can significantly extend the service life of the roofing system.',
+        ],
+      },
+      {
+        heading: 'Some commercial property owners choose to apply protective roof coatings to help extend the lifespan of an aging flat roof.',
+        paragraphs: [
+          'Coating systems create a seamless barrier that helps protect the roof from UV exposure, water intrusion, and weather related deterioration.',
+          'Understanding the expected lifespan of a flat roof helps property owners plan for maintenance, restoration, and eventual replacement. With proper installation and consistent inspections, many commercial flat roofs can perform reliably for decades.',
+        ],
+      },
+    ],
+    closing: [
+      'If your commercial flat roof is showing signs of aging, High Caliber Roofs can inspect the system and help you understand the best options to protect your building in Woodruff South Carolina.',
+    ],
+  },
 ];
 
 export function getBlogPost(slug: string) {
