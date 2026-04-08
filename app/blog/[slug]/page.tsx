@@ -125,6 +125,12 @@ export default async function BlogPostPage({ params }: BlogPostPageProps) {
                 >
                   Read the FAQ
                 </Link>
+                <Link
+                  href="/contact"
+                  className="inline-flex items-center justify-center bg-[#1A1A1A] hover:bg-[#2A2A2A] text-white px-6 py-3 rounded-[12px] font-bold text-sm uppercase transition-colors shadow-md hover:shadow-lg"
+                >
+                  Contact Us
+                </Link>
                 {post.videoLabel && (
                   <span className="text-sm text-gray-500">{post.videoLabel} coming soon</span>
                 )}
