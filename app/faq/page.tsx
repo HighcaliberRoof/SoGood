@@ -23,6 +23,14 @@ const faqs = [
     linkHref: '/blog/what-are-high-performance-coatings',
     linkLabel: 'Check out our Blog',
   },
+  {
+    id: 'rolled-roofing-insurance-requirements-faq',
+    question: 'Why do insurance providers have specific requirements for rolled roofing?',
+    answer:
+      'Insurance providers often have strict requirements for rolled roofing because it is typically installed on low-slope or flat roofs, which are more prone to leaks, drainage issues, and weather damage. Rolled roofing materials also tend to have a shorter lifespan and can be more easily punctured compared to more durable roofing systems, increasing the likelihood of insurance claims. Because of this higher risk, some insurers may charge higher premiums, limit coverage, or require roof upgrades.',
+    linkHref: '/blog/why-do-insurance-providers-have-specific-requirements-for-rolled-roofing',
+    linkLabel: 'Check out our Blog',
+  },
 ];
 
 export default function FAQPage() {
