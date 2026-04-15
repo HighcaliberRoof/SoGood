@@ -219,6 +219,56 @@ export const blogPosts: BlogPost[] = [
       'If your commercial flat roof is showing signs of aging, High Caliber Roofs can inspect the system and help you understand the best options to protect your building in Woodruff South Carolina.',
     ],
   },
+  {
+    slug: 'what-is-the-25-percent-rule-in-roofing',
+    title: 'What Is The 25% Rule In Roofing?',
+    excerpt:
+      'What is the 25% rule in roofing? The 25% rule is a building code guideline that requires a roof to be brought up to current standards if more than 25% of it is repaired or replaced within a 12 month period.',
+    publishDate: '2026-04-15',
+    readTime: '4 min read',
+    location: 'Woodruff, South Carolina',
+    heroImage: '/images/commercial-tpo-roof-blog-hero.webp',
+    seoTitle: 'What Is The 25% Rule In Roofing? | High Caliber Roofs',
+    seoDescription:
+      'What is the 25% rule in roofing? The 25% rule is a building code guideline that requires a roof to be brought up to current standards if more than 25% of it is repaired or replaced within a 12 month period.',
+    faqAnchor: 'twenty-five-percent-rule-roofing-faq',
+    intro: [
+      'What is the 25% rule in roofing? The 25% rule is a building code guideline that requires a roof to be brought up to current standards if more than 25% of it is repaired or replaced within a 12 month period. This rule is designed to prevent repeated patchwork on aging roofs and ensure the entire system meets modern safety and performance requirements.',
+      'This guideline is most commonly enforced in certain regions, but similar code requirements can affect large roofing projects in many areas. For property owners, this means that what starts as a partial repair could lead to a larger project if the repair scope crosses that threshold.',
+      'The purpose of the rule is to improve long term reliability. Instead of allowing multiple small repairs on a deteriorating roof, building codes may require a full upgrade to ensure safety, durability, and proper performance.',
+    ],
+    sections: [
+      {
+        heading: 'When repairs are spread across different sections of the roof within a 12 month period, they can add up quickly.',
+        paragraphs: [
+          'Once the total area exceeds 25 percent, the entire roofing system may need to meet current building codes rather than allowing continued partial fixes.',
+        ],
+      },
+      {
+        heading: 'This can affect project planning, timelines, and overall cost.',
+        paragraphs: [
+          'Understanding the rule ahead of time helps property owners make informed decisions about whether to proceed with repairs or consider broader solutions.',
+        ],
+      },
+      {
+        heading: 'Flat and low slope roofs are often more affected because damage can extend across larger areas.',
+        paragraphs: [
+          'Weather exposure, drainage issues, and aging materials can all contribute to widespread wear that pushes repairs past the threshold.',
+        ],
+      },
+      {
+        heading: 'Planning ahead is essential.',
+        paragraphs: [
+          'Regular inspections can identify damage early, allowing smaller repairs before they accumulate. This can help avoid triggering code requirements that lead to larger upgrades.',
+          'Working with an experienced roofing professional ensures that all repairs are evaluated properly and that any potential code implications are understood before work begins.',
+          'For property owners in Woodruff South Carolina, understanding how the 25% rule applies can help avoid unexpected project changes and ensure compliance with local building standards.',
+        ],
+      },
+    ],
+    closing: [
+      'If you are unsure how much of your roof is affected, High Caliber Roofs can provide an inspection and help you plan the next steps with confidence.',
+    ],
+  },
 ];
 
 export function getBlogPost(slug: string) {

@@ -39,6 +39,14 @@ const faqs = [
     linkHref: '/blog/what-is-the-lifespan-of-a-flat-roof',
     linkLabel: 'Check out our Blog',
   },
+  {
+    id: 'twenty-five-percent-rule-roofing-faq',
+    question: 'What is the 25% rule in roofing?',
+    answer:
+      'The 25% rule in roofing is a building code guideline that states if more than 25% of a roof is repaired or replaced within a 12-month period, the entire roof may need to be brought up to current building codes. This rule is designed to prevent repeated patchwork on aging roofs and ensure the entire system meets modern safety and performance standards. While it is most commonly enforced in states like Florida, similar code requirements can impact large repair projects elsewhere.',
+    linkHref: '/blog/what-is-the-25-percent-rule-in-roofing',
+    linkLabel: 'Check out our Blog',
+  },
 ];
 
 export default function FAQPage() {
