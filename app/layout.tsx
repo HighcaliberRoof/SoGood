@@ -8,6 +8,7 @@ import StickyCallButton from "@/components/StickyCallButton";
 import QuoteModalProvider from "@/components/QuoteModalProvider";
 import { RecaptchaProvider } from "@/components/RecaptchaProvider";
 import GoogleAdsTracking from "@/components/GoogleAdsTracking";
+import GhlNumberPoolRouteSync from "@/components/GhlNumberPoolRouteSync";
 import { loadSiteData } from "@/lib/load-data";
 import fs from 'fs';
 import path from 'path';
@@ -207,6 +208,7 @@ export default function RootLayout({
           </a>
         </noscript>
         <RecaptchaProvider>
+        <GhlNumberPoolRouteSync />
         <GoogleAdsTracking />
         <QuoteModalProvider>
         <Header
