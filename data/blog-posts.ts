@@ -19,6 +19,10 @@ export interface BlogPost {
   sections: BlogSection[];
   closing: string[];
   videoLabel?: string;
+  videoEmbed?: {
+    title: string;
+    src: string;
+  };
 }
 
 export const blogPosts: BlogPost[] = [
@@ -71,6 +75,10 @@ export const blogPosts: BlogPost[] = [
     closing: [
       'If your commercial roof is beginning to show signs of aging, High Caliber Roofs can evaluate the condition of your roof and help determine whether a professional coating system is the right solution for your building in Woodruff South Carolina.',
     ],
+    videoEmbed: {
+      title: 'What Are Advanced Coatings?',
+      src: 'https://www.youtube.com/embed/7N7_sUg6hN4?si=RwFGnEyGxWoo1jq_',
+    },
   },
   {
     slug: 'what-are-high-performance-coatings',
@@ -120,6 +128,10 @@ export const blogPosts: BlogPost[] = [
     closing: [
       'If your commercial roof is beginning to show signs of aging, High Caliber Roofs can inspect the system and help determine whether a professional roof coating is the right solution for your building in Woodruff South Carolina.',
     ],
+    videoEmbed: {
+      title: 'What Are High Performance Coatings?',
+      src: 'https://www.youtube.com/embed/qX-T4sfNoM4?si=dGCZPe8wC0BOcN_P',
+    },
   },
   {
     slug: 'why-do-insurance-providers-have-specific-requirements-for-rolled-roofing',
@@ -164,6 +176,10 @@ export const blogPosts: BlogPost[] = [
     closing: [
       'If you want to better understand the condition of your roofing system, High Caliber Roofs can inspect your roof and help you determine the best steps to maintain protection for your building in Woodruff South Carolina.',
     ],
+    videoEmbed: {
+      title: 'Why Do Insurance Providers Have Specific Requirements For Rolled Roofing?',
+      src: 'https://www.youtube.com/embed/wE0kNP8NamI?si=fGul5D98uUHBeQu7',
+    },
   },
   {
     slug: 'what-is-the-lifespan-of-a-flat-roof',
@@ -218,6 +234,10 @@ export const blogPosts: BlogPost[] = [
     closing: [
       'If your commercial flat roof is showing signs of aging, High Caliber Roofs can inspect the system and help you understand the best options to protect your building in Woodruff South Carolina.',
     ],
+    videoEmbed: {
+      title: 'What Is The Lifespan Of A Flat Roof?',
+      src: 'https://www.youtube.com/embed/jO1FhQKawF8?si=VoZ-Ui7l62aIuOAS',
+    },
   },
   {
     slug: 'what-is-the-25-percent-rule-in-roofing',
@@ -268,6 +288,10 @@ export const blogPosts: BlogPost[] = [
     closing: [
       'If you are unsure how much of your roof is affected, High Caliber Roofs can provide an inspection and help you plan the next steps with confidence.',
     ],
+    videoEmbed: {
+      title: 'What Is The 25% Rule In Roofing?',
+      src: 'https://www.youtube.com/embed/WfYrQ2X4Ov8?si=ZLHKhzPGtBHAhy3T',
+    },
   },
 ];
 

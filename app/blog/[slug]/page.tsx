@@ -81,6 +81,23 @@ export default async function BlogPostPage({ params }: BlogPostPageProps) {
               </p>
             ))}
 
+            {post.videoEmbed && (
+              <section className="mt-10">
+                <div className="not-prose rounded-[20px] border border-gray-200 bg-gray-50 p-4 sm:p-6">
+                  <div className="relative w-full overflow-hidden rounded-[16px] bg-black pt-[56.25%]">
+                    <iframe
+                      src={post.videoEmbed.src}
+                      title={post.videoEmbed.title}
+                      className="absolute inset-0 h-full w-full"
+                      allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+                      referrerPolicy="strict-origin-when-cross-origin"
+                      allowFullScreen
+                    />
+                  </div>
+                </div>
+              </section>
+            )}
+
             {post.sections.map((section) => (
               <section key={section.heading} className="mt-10">
                 {section.heading && (
