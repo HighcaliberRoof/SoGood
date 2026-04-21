@@ -47,6 +47,14 @@ const faqs = [
     linkHref: '/blog/what-is-the-25-percent-rule-in-roofing',
     linkLabel: 'Check out our Blog',
   },
+  {
+    id: 'where-flat-roofs-leak-most-faq',
+    question: 'Where do flat roofs leak most?',
+    answer:
+      'Flat roofs most commonly leak at seams, flashing details, and areas where water tends to pond due to poor drainage. Seams between roofing materials can separate over time, while flashing around HVAC units, vents, and edges is especially vulnerable to cracks and gaps. Ponding water is another major cause, as standing water can slowly break down the roofing system and lead to leaks.',
+    linkHref: '/blog/where-do-flat-roofs-leak-most',
+    linkLabel: 'Check out our Blog',
+  },
 ];
 
 export default function FAQPage() {

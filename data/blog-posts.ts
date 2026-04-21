@@ -293,6 +293,56 @@ export const blogPosts: BlogPost[] = [
       src: 'https://www.youtube.com/embed/WfYrQ2X4Ov8?si=ZLHKhzPGtBHAhy3T',
     },
   },
+  {
+    slug: 'where-do-flat-roofs-leak-most',
+    title: 'Where Do Flat Roofs Leak Most?',
+    excerpt:
+      'Where do flat roofs leak most? Flat roofs are more prone to leaks in specific areas where materials meet or water collects.',
+    publishDate: '2026-04-21',
+    readTime: '4 min read',
+    location: 'Woodruff, South Carolina',
+    heroImage: '/images/commercial-tpo-roof-blog-hero.webp',
+    seoTitle: 'Where Do Flat Roofs Leak Most? | High Caliber Roofs',
+    seoDescription:
+      'Where do flat roofs leak most? Flat roofs are more prone to leaks in specific areas where materials meet or water collects.',
+    faqAnchor: 'where-flat-roofs-leak-most-faq',
+    intro: [
+      'Where do flat roofs leak most? Flat roofs are more prone to leaks in specific areas where materials meet or water collects. Understanding these common problem spots can help property owners prevent costly damage and extend the life of their roofing system.',
+      'One of the most common leak points is at seams. Flat roofing systems are installed in sections, and the seams between those sections can weaken over time. Exposure to temperature changes and sunlight can cause materials to expand, contract, and eventually separate, allowing water to seep through.',
+      'Flashing is another major area where leaks develop. Flashing is used around roof penetrations such as HVAC units, vents, and edges. Because these areas involve transitions between surfaces, they are more vulnerable to cracking, gaps, and deterioration over time.',
+    ],
+    sections: [
+      {
+        heading: 'Ponding water is also a leading cause of flat roof leaks.',
+        paragraphs: [
+          'When drainage is not working properly, water can collect in low spots and remain there for extended periods. This standing water gradually breaks down roofing materials and increases the risk of leaks forming.',
+        ],
+      },
+      {
+        heading: 'Roof penetrations and equipment areas often experience more wear and tear due to foot traffic and maintenance activity.',
+        paragraphs: [
+          'These areas require proper sealing and regular inspection to prevent damage from turning into leaks.',
+        ],
+      },
+      {
+        heading: 'As flat roofs age, materials naturally begin to deteriorate.',
+        paragraphs: [
+          'Membranes can crack, blister, or lose flexibility, making them more susceptible to water intrusion. Environmental conditions such as heat, humidity, and heavy rainfall can accelerate this process.',
+        ],
+      },
+      {
+        heading: 'Preventive maintenance is key to avoiding leaks.',
+        paragraphs: [
+          'Regular inspections help identify weak seams, damaged flashing, and drainage issues before they lead to larger problems. Keeping drains clear and addressing small repairs early can significantly reduce the risk of major damage.',
+          'For property owners in Woodruff South Carolina, understanding these high risk areas helps protect your building and avoid unexpected repairs.',
+        ],
+      },
+    ],
+    closing: [
+      'If your flat roof is showing signs of wear or possible leaks, High Caliber Roofs can provide an inspection and help you take the next step toward protecting your property.',
+    ],
+    videoLabel: 'Watch our video: Coming soon',
+  },
 ];
 
 export function getBlogPost(slug: string) {
