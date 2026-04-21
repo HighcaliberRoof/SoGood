@@ -101,18 +101,6 @@ export default async function BlogPostPage({ params }: BlogPostPageProps) {
               </section>
             ))}
 
-            <section className="mt-10">
-              {post.closing.map((paragraph) => (
-                <Link
-                  key={paragraph}
-                  href="/contact"
-                  className="block text-base sm:text-lg leading-relaxed text-gray-700 mb-5 hover:text-[#46EA00] transition-colors"
-                >
-                  {paragraph}
-                </Link>
-              ))}
-            </section>
-
             {post.videoEmbed && (
               <section className="mt-10">
                 <div className="not-prose rounded-[20px] border border-gray-200 bg-gray-50 p-4 sm:p-6">
@@ -129,6 +117,18 @@ export default async function BlogPostPage({ params }: BlogPostPageProps) {
                 </div>
               </section>
             )}
+
+            <section className="mt-10">
+              {post.closing.map((paragraph) => (
+                <Link
+                  key={paragraph}
+                  href="/contact"
+                  className="block text-base sm:text-lg leading-relaxed text-gray-700 mb-5 hover:text-[#46EA00] transition-colors"
+                >
+                  {paragraph}
+                </Link>
+              ))}
+            </section>
           </div>
 
           <div className="mt-12 rounded-[20px] border border-gray-200 bg-gray-50 p-6 sm:p-8">

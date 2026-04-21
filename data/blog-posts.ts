@@ -341,7 +341,10 @@ export const blogPosts: BlogPost[] = [
     closing: [
       'If your flat roof is showing signs of wear or possible leaks, High Caliber Roofs can provide an inspection and help you take the next step toward protecting your property.',
     ],
-    videoLabel: 'Watch our video: Coming soon',
+    videoEmbed: {
+      title: 'Where Do Flat Roofs Leak Most?',
+      src: 'https://www.youtube.com/embed/GkaKsNgVUQY?si=0whrf6QU7ZzMUEtL',
+    },
   },
 ];
 
