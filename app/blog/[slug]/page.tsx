@@ -148,7 +148,7 @@ export default async function BlogPostPage({ params }: BlogPostPageProps) {
                   Read the FAQ
                 </Link>
                 {post.videoLabel && (
-                  <span className="text-sm text-gray-500">{post.videoLabel} coming soon</span>
+                  <span className="text-sm text-gray-500">{post.videoLabel}</span>
                 )}
               </div>
             </div>
