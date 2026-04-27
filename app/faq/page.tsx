@@ -55,6 +55,14 @@ const faqs = [
     linkHref: '/blog/where-do-flat-roofs-leak-most',
     linkLabel: 'Check out our Blog',
   },
+  {
+    id: 'recoat-rubber-roof-faq',
+    question: 'Can you recoat a rubber roof?',
+    answer:
+      'Yes, a rubber roof can be recoated, and it is one of the most effective ways to extend the lifespan of a commercial roofing system without full replacement. Applying Commercial Metal or Flat Roof Coatings over an EPDM rubber roof helps restore waterproofing, protect against UV exposure, and seal seams and minor defects. This process eliminates the need for tear-off, reduces operational disruption, and supports long-term asset performance. Building owners and facility managers in Greenville, South Carolina rely on High Caliber Roof to evaluate EPDM systems and apply coating solutions designed for durability and efficiency.',
+    linkHref: '/blog/can-you-recoat-a-rubber-roof',
+    linkLabel: 'Check out our Blog',
+  },
 ];
 
 export default function FAQPage() {

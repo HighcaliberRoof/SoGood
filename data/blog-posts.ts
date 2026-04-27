@@ -346,6 +346,78 @@ export const blogPosts: BlogPost[] = [
       src: 'https://www.youtube.com/embed/GkaKsNgVUQY?si=0whrf6QU7ZzMUEtL',
     },
   },
+  {
+    slug: 'can-you-recoat-a-rubber-roof',
+    title: 'Can You Recoat A Rubber Roof?',
+    excerpt:
+      'Can you recoat a rubber roof? For building owners and facility managers, this is an important question when evaluating cost-effective maintenance strategies for a commercial property.',
+    publishDate: '2026-04-27',
+    readTime: '4 min read',
+    location: 'Greenville, South Carolina',
+    heroImage: '/images/commercial-tpo-roof-blog-hero.webp',
+    seoTitle: 'Can You Recoat A Rubber Roof? | High Caliber Roofs',
+    seoDescription:
+      'Can you recoat a rubber roof? In many cases, recoating an EPDM rubber roof is a practical solution for restoring performance and extending service life without full replacement.',
+    faqAnchor: 'recoat-rubber-roof-faq',
+    intro: [
+      'Can you recoat a rubber roof? For building owners and facility managers, this is an important question when evaluating cost-effective maintenance strategies for a commercial property. In many cases, recoating an EPDM rubber roof is a practical solution for restoring performance and extending service life without full replacement.',
+      'For commercial properties in Greenville, South Carolina, recoating is commonly used to improve waterproofing, reduce long-term costs, and maintain system performance with minimal disruption.',
+    ],
+    sections: [
+      {
+        heading: 'What Does It Mean to Recoat a Rubber Roof',
+        paragraphs: [
+          'Recoating involves applying a seamless layer of Commercial Metal or Flat Roof Coatings over an existing EPDM roofing system. This creates a protective barrier that reinforces the membrane and improves durability.',
+          'This approach is often used alongside TPO and EPDM systems as part of a long-term maintenance plan.',
+        ],
+      },
+      {
+        heading: 'Why EPDM Roofs Need Recoating',
+        paragraphs: [
+          'Over time, EPDM roofs experience wear from environmental exposure. Common issues include:',
+          'Recoating helps address these issues before they develop into larger problems.',
+        ],
+        bullets: [
+          'UV degradation',
+          'Seam separation',
+          'Surface cracking',
+          'Reduced waterproofing performance',
+        ],
+      },
+      {
+        heading: 'Benefits of Recoating for Commercial Properties',
+        paragraphs: [
+          'Recoating offers several advantages for building owners and facility managers:',
+        ],
+        bullets: [
+          'Extends roof lifespan without full replacement',
+          'Restores waterproofing and seals minor defects',
+          'Protects against UV exposure and environmental wear',
+          'Improves energy efficiency with reflective coatings',
+          'Minimizes disruption to business operations',
+        ],
+      },
+      {
+        heading: 'When Recoating Is the Right Option',
+        paragraphs: [
+          'Recoating is most effective when the roof structure is still sound and damage is limited to surface wear. A professional inspection ensures the system is suitable for coating.',
+        ],
+      },
+      {
+        heading: 'Why Professional Application Matters',
+        paragraphs: [
+          'Proper preparation and application are essential for long-term performance. High Caliber Roof specializes in coating systems designed for commercial roofing, including EPDM and TPO applications.',
+        ],
+      },
+    ],
+    closing: [
+      'Schedule your commercial roof coating service today with High Caliber Roof in Greenville, South Carolina.',
+    ],
+    videoEmbed: {
+      title: 'Can You Recoat A Rubber Roof?',
+      src: 'https://www.youtube.com/embed/Ds_qpW3an9o?si=14-VHOv0XBf10vwl',
+    },
+  },
 ];
 
 export function getBlogPost(slug: string) {
