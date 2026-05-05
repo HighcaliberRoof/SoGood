@@ -515,7 +515,10 @@ export const blogPosts: BlogPost[] = [
     closing: [
       'Schedule a professional roof evaluation with High Caliber Roof to ensure your system is built for long-term performance.',
     ],
-    videoLabel: 'Watch our video',
+    videoEmbed: {
+      title: 'Why Don’t Insurance Companies Like Spray Foam?',
+      src: 'https://www.youtube.com/embed/MuTJq4rkGpI?si=eDR8UNoqnz6NiM15',
+    },
   },
 ];
 
