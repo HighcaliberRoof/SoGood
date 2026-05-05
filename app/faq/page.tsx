@@ -63,6 +63,14 @@ const faqs = [
     linkHref: '/blog/can-you-recoat-a-rubber-roof',
     linkLabel: 'Check out our Blog',
   },
+  {
+    id: 'spray-foam-insurance-faq',
+    question: 'Why don’t insurance companies like spray foam?',
+    answer:
+      'Spray foam can raise concerns in commercial roofing because it may trap moisture, conceal structural issues, and make inspections more difficult over time. When applied to the underside of a roof system, it can hide leaks, corrosion, or substrate deterioration, preventing early detection and maintenance. This can complicate long-term asset management and increase the risk of undetected damage. For commercial properties, systems like TPO, EPDM, or Commercial Metal or Flat Roof Coatings are often preferred because they allow for better inspection, maintenance, and long-term performance.',
+    linkHref: '/blog/why-dont-insurance-companies-like-spray-foam',
+    linkLabel: 'Check out our Blog',
+  },
 ];
 
 export default function FAQPage() {

@@ -418,6 +418,105 @@ export const blogPosts: BlogPost[] = [
       src: 'https://www.youtube.com/embed/Ds_qpW3an9o?si=14-VHOv0XBf10vwl',
     },
   },
+  {
+    slug: 'why-dont-insurance-companies-like-spray-foam',
+    title: 'Why Don’t Insurance Companies Like Spray Foam?',
+    excerpt:
+      'Why don’t insurance companies like spray foam? This is a common question for building owners and facility managers who are evaluating insulation and roofing options for commercial properties.',
+    publishDate: '2026-05-05',
+    readTime: '4 min read',
+    location: 'Greenville, South Carolina',
+    heroImage: '/images/commercial-tpo-roof-blog-hero.webp',
+    seoTitle: 'Why Don’t Insurance Companies Like Spray Foam? | High Caliber Roofs',
+    seoDescription:
+      'Why don’t insurance companies like spray foam? Spray foam can create long-term challenges that impact maintenance, inspections, and overall roof performance.',
+    faqAnchor: 'spray-foam-insurance-faq',
+    intro: [
+      'Why don’t insurance companies like spray foam? This is a common question for building owners and facility managers who are evaluating insulation and roofing options for commercial properties. While spray foam can improve insulation, it can also create long-term challenges that impact maintenance, inspections, and overall roof performance.',
+      'For commercial properties, understanding these risks is critical before making a decision.',
+    ],
+    sections: [
+      {
+        heading: 'Moisture Retention Risks',
+        paragraphs: [
+          'One of the biggest concerns with spray foam is its ability to trap moisture within a roofing system.',
+          'Over time, this can lead to corrosion, mold growth, and structural deterioration.',
+        ],
+        bullets: [
+          'Water can become trapped inside the assembly',
+          'Moisture may not be visible on the surface',
+          'Damage can spread without detection',
+        ],
+      },
+      {
+        heading: 'Hidden Structural Issues',
+        paragraphs: [
+          'Spray foam is often applied to the underside of roofing systems, which can conceal problems.',
+        ],
+        bullets: [
+          'Leaks',
+          'Seam failures',
+          'Substrate deterioration',
+        ],
+      },
+      {
+        heading: 'Inspection Challenges',
+        paragraphs: [
+          'Commercial roofing systems are designed to be inspected regularly. Spray foam makes this process more complicated.',
+          'This can impact how insurance providers assess risk and long-term performance.',
+        ],
+        bullets: [
+          'Surface conditions are harder to evaluate',
+          'Problem areas may not be visible',
+          'Maintenance becomes less proactive',
+        ],
+      },
+      {
+        heading: 'More Complex Repairs',
+        paragraphs: [
+          'When issues occur, repairs can be more difficult.',
+        ],
+        bullets: [
+          'Remove sections of foam',
+          'Locate the source of the problem',
+          'Restore both the foam and roofing system',
+        ],
+      },
+      {
+        heading: 'Impact on Long-Term Performance',
+        paragraphs: [
+          'Spray foam can also affect ventilation and airflow if not applied correctly.',
+          'These factors contribute to why insurance companies may view spray foam as a higher risk option.',
+        ],
+        bullets: [
+          'Heat buildup',
+          'Moisture accumulation',
+          'Reduced system lifespan',
+        ],
+      },
+      {
+        heading: 'Preferred Roofing Systems',
+        paragraphs: [
+          'Many commercial roofing systems are designed for visibility and long-term maintenance.',
+        ],
+        bullets: [
+          'TPO roofing systems',
+          'EPDM roofing systems',
+          'Commercial Metal or Flat Roof Coatings',
+        ],
+      },
+      {
+        heading: 'Final Thoughts',
+        paragraphs: [
+          'Why don’t insurance companies like spray foam? Spray foam can trap moisture, hide structural issues, and make inspections more difficult, increasing the risk of undetected damage. Choosing roofing systems that support visibility and maintenance helps protect your property and ensures better long-term results.',
+        ],
+      },
+    ],
+    closing: [
+      'Schedule a professional roof evaluation with High Caliber Roof to ensure your system is built for long-term performance.',
+    ],
+    videoLabel: 'Watch our video',
+  },
 ];
 
 export function getBlogPost(slug: string) {
