@@ -71,6 +71,14 @@ const faqs = [
     linkHref: '/blog/why-dont-insurance-companies-like-spray-foam',
     linkLabel: 'Check out our Blog',
   },
+  {
+    id: 'metal-roof-refinished-faq',
+    question: 'Can a metal roof be refinished?',
+    answer:
+      'Yes, a metal roof can be refinished, but it must be handled carefully to protect the integrity of the existing system and maintain manufacturer warranty compliance. Refinishing typically involves cleaning the surface, repairing problem areas, and applying commercial metal roof coatings to restore protection, improve energy efficiency, and extend the roof’s service life. Many building owners and facility managers choose coatings instead of full replacement because they seal leaks, prevent corrosion, and avoid costly tear-off. Commercial property owners in Greenville, South Carolina, trust High Caliber Roofs to assess and refinish metal roofing systems using professional-grade coating solutions.',
+    linkHref: '/blog/can-a-metal-roof-be-refinished',
+    linkLabel: 'Check out our Blog',
+  },
 ];
 
 export default function FAQPage() {

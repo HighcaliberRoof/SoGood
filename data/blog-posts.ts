@@ -520,6 +520,101 @@ export const blogPosts: BlogPost[] = [
       src: 'https://www.youtube.com/embed/MuTJq4rkGpI?si=eDR8UNoqnz6NiM15',
     },
   },
+  {
+    slug: 'can-a-metal-roof-be-refinished',
+    title: 'Can A Metal Roof Be Refinished?',
+    excerpt:
+      'Can a metal roof be refinished? For building owners and facility managers, this is a critical question when a commercial roofing system begins to show signs of wear.',
+    publishDate: '2026-05-05',
+    readTime: '4 min read',
+    location: 'Greenville, South Carolina',
+    heroImage: '/images/commercial-tpo-roof-blog-hero.webp',
+    seoTitle: 'Can A Metal Roof Be Refinished? | High Caliber Roofs',
+    seoDescription:
+      'Can a metal roof be refinished? In many cases, refinishing is one of the most cost-effective strategies to restore performance without committing to a full roof replacement.',
+    faqAnchor: 'metal-roof-refinished-faq',
+    intro: [
+      'Can a metal roof be refinished? For building owners and facility managers, this is a critical question when a commercial roofing system begins to show signs of wear. In many cases, refinishing is one of the most cost-effective strategies to restore performance without committing to a full roof replacement.',
+      'Instead of removing the existing system, refinishing involves cleaning, repairing, and applying commercial metal or flat roof coatings designed to extend the life of the roof while improving long-term performance.',
+      'For commercial properties in Greenville, South Carolina, refinishing a metal roof is a practical solution for addressing leaks, corrosion, and weathering while minimizing disruption to daily operations.',
+    ],
+    sections: [
+      {
+        heading: 'What Does It Mean to Refinish a Metal Roof?',
+        paragraphs: [
+          'Refinishing restores an existing commercial roofing system by preparing the surface and applying a protective coating system. This process enhances durability and helps extend the functional lifespan of the roof.',
+          'The process typically includes:',
+          'These coatings can also be used alongside TPO or EPDM systems as part of a broader commercial roof maintenance strategy.',
+        ],
+        bullets: [
+          'Surface cleaning and preparation',
+          'Repairing seams and fasteners',
+          'Treating corrosion and rust',
+          'Applying a high-performance commercial coating system',
+        ],
+      },
+      {
+        heading: 'Why Metal Roofs Need Refinishing',
+        paragraphs: [
+          'Over time, commercial metal roofs experience deterioration from environmental exposure. Common issues include:',
+          'In Greenville, South Carolina, heat, humidity, and heavy rainfall accelerate these conditions, making refinishing a proactive solution for long-term protection.',
+        ],
+        bullets: [
+          'Rust and oxidation',
+          'Loose or failing fasteners',
+          'Seam separation',
+          'UV degradation',
+        ],
+      },
+      {
+        heading: 'Benefits of Refinishing a Metal Roof',
+        paragraphs: [
+          'Refinishing provides several advantages for commercial properties:',
+          'For many facility managers, coatings offer a strategic alternative to full system replacement, especially when the structure remains sound.',
+        ],
+        bullets: [
+          'Extends roof lifespan',
+          'Seals leaks and prevents water intrusion',
+          'Protects against corrosion',
+          'Improves energy efficiency',
+          'Avoids costly tear-off and replacement',
+        ],
+      },
+      {
+        heading: 'The Importance of Proper Preparation',
+        paragraphs: [
+          'Proper preparation is essential for coating performance. Without it, even high-quality systems can fail prematurely.',
+          'Preparation includes:',
+          'This ensures the coating bonds correctly and performs long term.',
+        ],
+        bullets: [
+          'Thorough cleaning',
+          'Rust treatment',
+          'Sealing penetrations and seams',
+          'Addressing structural concerns',
+        ],
+      },
+      {
+        heading: 'When Refinishing Is the Right Option',
+        paragraphs: [
+          'Refinishing is ideal when a commercial roof is structurally sound but showing signs of aging. If widespread structural damage is present, replacement may be required.',
+        ],
+      },
+      {
+        heading: 'Why Professional Installation Matters',
+        paragraphs: [
+          'Professional installation ensures the coating system is applied correctly and performs as intended. High Caliber Roofs specializes in commercial roof coating systems for metal, TPO, and EPDM roofing systems.',
+        ],
+      },
+    ],
+    closing: [
+      'Schedule your commercial roof coating service today with High Caliber Roofs in Greenville, South.',
+    ],
+    videoEmbed: {
+      title: 'Can A Metal Roof Be Refinished?',
+      src: 'https://www.youtube.com/embed/fnaDL53HwE0?si=PkAiaul5F9a6XkvP',
+    },
+  },
 ];
 
 export function getBlogPost(slug: string) {
