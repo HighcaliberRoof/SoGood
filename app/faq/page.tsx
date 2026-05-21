@@ -79,6 +79,14 @@ const faqs = [
     linkHref: '/blog/can-a-metal-roof-be-refinished',
     linkLabel: 'Check out our Blog',
   },
+  {
+    id: 'recover-flat-roof-faq',
+    question: 'Can you recover a flat roof?',
+    answer:
+      'Yes, a flat roof can often be recovered instead of replaced, depending on its condition and structural integrity. Recovery typically involves repairing damaged areas and applying Commercial Metal or Flat Roof Coatings over the existing system to restore waterproofing and extend its lifespan. This approach eliminates tear-off, reduces costs, and minimizes disruption to business operations. Building owners and facility managers in Greenville, South Carolina rely on High Caliber Roofs to evaluate flat roofing systems, including TPO and EPDM, and provide restoration solutions that meet commercial performance standards.',
+    linkHref: '/blog/can-you-recover-a-flat-roof',
+    linkLabel: 'Check out our Blog',
+  },
 ];
 
 export default function FAQPage() {
