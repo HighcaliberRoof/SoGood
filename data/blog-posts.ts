@@ -681,6 +681,78 @@ export const blogPosts: BlogPost[] = [
       src: 'https://www.youtube.com/embed/VsUuxZWvj1w?si=ZRBRMvObJ-saJZHq',
     },
   },
+  {
+    slug: 'how-many-times-can-you-recoat-a-flat-roof',
+    title: 'How Many Times Can You Recoat A Flat Roof?',
+    excerpt:
+      'How many times can you recoat a flat roof? For building owners and facility managers, this is a key consideration when planning long-term maintenance and capital expenditures for a commercial property.',
+    publishDate: '2026-05-25',
+    readTime: '4 min read',
+    location: 'Greer, South Carolina',
+    heroImage: '/images/commercial-tpo-roof-blog-hero.webp',
+    seoTitle: 'How Many Times Can You Recoat A Flat Roof? | High Caliber Roofs',
+    seoDescription:
+      'How many times can you recoat a flat roof? In most cases, a flat roof can be recoated multiple times, provided the existing system remains structurally sound.',
+    faqAnchor: 'recoat-flat-roof-multiple-times-faq',
+    intro: [
+      'How many times can you recoat a flat roof? For building owners and facility managers, this is a key consideration when planning long-term maintenance and capital expenditures for a commercial property. In most cases, a flat roof can be recoated multiple times, provided the existing system remains structurally sound.',
+      'For commercial properties in Greer, South Carolina, recoating is a strategic approach to extending roof life, improving performance, and avoiding the cost and disruption of full replacement.',
+    ],
+    sections: [
+      {
+        heading: 'How Flat Roof Recoating Works',
+        paragraphs: [
+          'Recoating involves applying a new layer of Commercial Metal or Flat Roof Coatings over the existing system. This creates a seamless membrane that restores waterproofing and protects the roof from environmental exposure.',
+          'These coating systems are commonly used across TPO and EPDM roofing systems as part of a long-term asset management strategy.',
+        ],
+      },
+      {
+        heading: 'Is There a Limit to Recoating?',
+        paragraphs: [
+          'There is no strict limit to how many times a flat roof can be recoated. The determining factor is the condition of the underlying system.',
+          'If the structure is sound, insulation is dry, and existing coatings are properly adhered, additional coating applications can continue to extend performance over time.',
+        ],
+      },
+      {
+        heading: 'Coating Lifespans and Maintenance Cycles',
+        paragraphs: [
+          'Different coating systems require maintenance at different intervals:',
+          'With consistent inspections and maintenance, multiple coating cycles can extend a commercial roof’s service life for decades.',
+        ],
+        bullets: [
+          'Acrylic coatings typically require recoating every 5 to 7 years',
+          'Silicone coatings can last 10 to 15 years before reapplication',
+        ],
+      },
+      {
+        heading: 'Benefits of Recoating for Commercial Properties',
+        paragraphs: [
+          'Recoating offers several advantages for building owners and facility managers:',
+        ],
+        bullets: [
+          'Extends roof lifespan without full replacement',
+          'Reduces capital expenditure and lifecycle costs',
+          'Minimizes operational disruption',
+          'Improves energy efficiency through reflective surfaces',
+          'Enhances long-term asset protection',
+        ],
+      },
+      {
+        heading: 'The Importance of Ongoing Inspections',
+        paragraphs: [
+          'Routine inspections are essential for determining the right time to recoat. Addressing wear early allows each coating cycle to perform effectively and prevents more costly repairs later.',
+          'High Caliber Roofs specializes in evaluating commercial roofing systems and applying coatings designed for metal, TPO, and EPDM applications.',
+        ],
+      },
+    ],
+    closing: [
+      'Schedule your commercial roof coating service today with High Caliber Roofs in Greer, South Carolina.',
+    ],
+    videoEmbed: {
+      title: 'How Many Times Can You Recoat A Flat Roof?',
+      src: 'https://www.youtube.com/embed/4CfZ3hpSRxE?si=Tkic9h89g10VUD70',
+    },
+  },
 ];
 
 export function getBlogPost(slug: string) {

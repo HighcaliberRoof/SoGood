@@ -87,6 +87,14 @@ const faqs = [
     linkHref: '/blog/can-you-recover-a-flat-roof',
     linkLabel: 'Check out our Blog',
   },
+  {
+    id: 'recoat-flat-roof-multiple-times-faq',
+    question: 'How many times can you recoat a flat roof?',
+    answer:
+      'A flat roof can be recoated multiple times as long as the underlying roofing system remains structurally sound. Most commercial roofing systems, including TPO and EPDM, can go through several coating cycles using Commercial Metal or Flat Roof Coatings. Acrylic coatings typically require recoating every 5 to 7 years, while silicone coatings can last 10 to 15 years before reapplication. Each recoat adds another protective layer, extending the roof’s service life and supporting long-term asset performance without requiring full replacement. Building owners and facility managers in Greer, South Carolina rely on High Caliber Roofs to evaluate coating systems and implement maintenance strategies that maximize roof lifespan.',
+    linkHref: '/blog/how-many-times-can-you-recoat-a-flat-roof',
+    linkLabel: 'Check out our Blog',
+  },
 ];
 
 export default function FAQPage() {
