@@ -95,6 +95,14 @@ const faqs = [
     linkHref: '/blog/how-many-times-can-you-recoat-a-flat-roof',
     linkLabel: 'Check out our Blog',
   },
+  {
+    id: 'silicone-roof-coating-lifespan-faq',
+    question: 'How long will a silicone roof coating last?',
+    answer:
+      'A silicone roof coating typically lasts between 10 and 20 years, with many systems reaching 15 years or more when properly installed and maintained. Its durability comes from strong resistance to UV exposure, ponding water, and temperature fluctuations, making it ideal for commercial roofing systems such as TPO and EPDM. Regular inspections, proper application thickness, and ongoing maintenance play a key role in maximizing lifespan. Recoating can further extend protection without requiring a full replacement, supporting long-term asset performance. Building owners and facility managers in Spartanburg, South Carolina rely on High Caliber Roofs to apply and maintain Commercial Metal or Flat Roof Coatings that deliver consistent, long-term results.',
+    linkHref: '/blog/how-long-will-a-silicone-roof-coating-last',
+    linkLabel: 'Check out our Blog',
+  },
 ];
 
 export default function FAQPage() {
