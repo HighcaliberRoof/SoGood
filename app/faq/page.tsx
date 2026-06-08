@@ -103,6 +103,14 @@ const faqs = [
     linkHref: '/blog/how-long-will-a-silicone-roof-coating-last',
     linkLabel: 'Check out our Blog',
   },
+  {
+    id: 'roofs-replaced-too-early-faq',
+    question: 'Is it true that roofs are often replaced too early?',
+    answer:
+      'Yes, many commercial roofs are replaced earlier than necessary, especially when restoration or coating systems could extend their lifespan. If the underlying structure is still sound, applying Commercial Metal or Flat Roof Coatings to systems like TPO or EPDM can restore waterproofing, improve performance, and delay costly replacement for years. Premature replacement often happens due to lack of inspections or awareness of restoration options. Building owners and facility managers in Greenville, SC can rely on High Caliber Roofs to determine whether a roof truly needs replacement or can be restored with a cost-effective coating solution.',
+    linkHref: '/blog/is-it-true-that-roofs-are-often-replaced-too-early',
+    linkLabel: 'Check out our Blog',
+  },
 ];
 
 export default function FAQPage() {
